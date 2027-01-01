@@ -47,7 +47,9 @@ for (const dir of dirs) {
   for (const field of ["dependencies", "optionalDependencies", "peerDependencies", "devDependencies"]) {
     if (!pkg[field]) continue;
     for (const [dep, spec] of Object.entries(pkg[field])) {
-      if (spec !== "workspace:*" && spec !== "workspace:^") continue;
+      const isInternal = spec === "workspace:*" || spec === "workspace:^" ||
+        spec.startsWith(rawRepo) || spec.startsWith(repo);
+      if (!isInternal) continue;
       const target = nameToDir.get(dep);
       if (!target) throw new Error(`${pkg.name}: no local package for ${dep}`);
       pkg[field][dep] = `${repo}#${tag}&path:packages/${target}`;
