@@ -1,0 +1,710 @@
+{
+  "name": "@blitzts/codemirror",
+  "version": "0.2.0",
+  "description": "Pure TypeScript source packages for CodeMirror 6 and Vim, with all OpenIDEA/ScriptC patches inlined; Lezer is published separately as @blitzts/lezer",
+  "type": "module",
+  "exports": {
+    "./codemirror-autocomplete": {
+      "types": "./packages/codemirror-autocomplete/dist/index.d.ts",
+      "default": "./packages/codemirror-autocomplete/dist/index.ts"
+    },
+    "./codemirror-autocomplete/dist/index": {
+      "types": "./packages/codemirror-autocomplete/dist/index.d.ts",
+      "default": "./packages/codemirror-autocomplete/dist/index.ts"
+    },
+    "./codemirror-commands": {
+      "types": "./packages/codemirror-commands/dist/index.d.ts",
+      "default": "./packages/codemirror-commands/dist/index.ts"
+    },
+    "./codemirror-commands/dist/index": {
+      "types": "./packages/codemirror-commands/dist/index.d.ts",
+      "default": "./packages/codemirror-commands/dist/index.ts"
+    },
+    "./codemirror-lang-angular": {
+      "types": "./packages/codemirror-lang-angular/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-angular/dist/index.ts"
+    },
+    "./codemirror-lang-angular/dist/index": {
+      "types": "./packages/codemirror-lang-angular/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-angular/dist/index.ts"
+    },
+    "./codemirror-lang-cpp": {
+      "types": "./packages/codemirror-lang-cpp/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-cpp/dist/index.ts"
+    },
+    "./codemirror-lang-cpp/dist/index": {
+      "types": "./packages/codemirror-lang-cpp/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-cpp/dist/index.ts"
+    },
+    "./codemirror-lang-css": {
+      "types": "./packages/codemirror-lang-css/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-css/dist/index.ts"
+    },
+    "./codemirror-lang-css/dist/index": {
+      "types": "./packages/codemirror-lang-css/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-css/dist/index.ts"
+    },
+    "./codemirror-lang-go": {
+      "types": "./packages/codemirror-lang-go/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-go/dist/index.ts"
+    },
+    "./codemirror-lang-go/dist/index": {
+      "types": "./packages/codemirror-lang-go/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-go/dist/index.ts"
+    },
+    "./codemirror-lang-html": {
+      "types": "./packages/codemirror-lang-html/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-html/dist/index.ts"
+    },
+    "./codemirror-lang-html/dist/index": {
+      "types": "./packages/codemirror-lang-html/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-html/dist/index.ts"
+    },
+    "./codemirror-lang-java": {
+      "types": "./packages/codemirror-lang-java/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-java/dist/index.ts"
+    },
+    "./codemirror-lang-java/dist/index": {
+      "types": "./packages/codemirror-lang-java/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-java/dist/index.ts"
+    },
+    "./codemirror-lang-javascript": {
+      "types": "./packages/codemirror-lang-javascript/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-javascript/dist/index.ts"
+    },
+    "./codemirror-lang-javascript/dist/index": {
+      "types": "./packages/codemirror-lang-javascript/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-javascript/dist/index.ts"
+    },
+    "./codemirror-lang-jinja": {
+      "types": "./packages/codemirror-lang-jinja/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-jinja/dist/index.ts"
+    },
+    "./codemirror-lang-jinja/dist/index": {
+      "types": "./packages/codemirror-lang-jinja/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-jinja/dist/index.ts"
+    },
+    "./codemirror-lang-json": {
+      "types": "./packages/codemirror-lang-json/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-json/dist/index.ts"
+    },
+    "./codemirror-lang-json/dist/index": {
+      "types": "./packages/codemirror-lang-json/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-json/dist/index.ts"
+    },
+    "./codemirror-lang-less": {
+      "types": "./packages/codemirror-lang-less/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-less/dist/index.ts"
+    },
+    "./codemirror-lang-less/dist/index": {
+      "types": "./packages/codemirror-lang-less/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-less/dist/index.ts"
+    },
+    "./codemirror-lang-liquid": {
+      "types": "./packages/codemirror-lang-liquid/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-liquid/dist/index.ts"
+    },
+    "./codemirror-lang-liquid/dist/index": {
+      "types": "./packages/codemirror-lang-liquid/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-liquid/dist/index.ts"
+    },
+    "./codemirror-lang-markdown": {
+      "types": "./packages/codemirror-lang-markdown/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-markdown/dist/index.ts"
+    },
+    "./codemirror-lang-markdown/dist/index": {
+      "types": "./packages/codemirror-lang-markdown/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-markdown/dist/index.ts"
+    },
+    "./codemirror-lang-php": {
+      "types": "./packages/codemirror-lang-php/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-php/dist/index.ts"
+    },
+    "./codemirror-lang-php/dist/index": {
+      "types": "./packages/codemirror-lang-php/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-php/dist/index.ts"
+    },
+    "./codemirror-lang-python": {
+      "types": "./packages/codemirror-lang-python/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-python/dist/index.ts"
+    },
+    "./codemirror-lang-python/dist/index": {
+      "types": "./packages/codemirror-lang-python/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-python/dist/index.ts"
+    },
+    "./codemirror-lang-rust": {
+      "types": "./packages/codemirror-lang-rust/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-rust/dist/index.ts"
+    },
+    "./codemirror-lang-rust/dist/index": {
+      "types": "./packages/codemirror-lang-rust/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-rust/dist/index.ts"
+    },
+    "./codemirror-lang-sass": {
+      "types": "./packages/codemirror-lang-sass/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-sass/dist/index.ts"
+    },
+    "./codemirror-lang-sass/dist/index": {
+      "types": "./packages/codemirror-lang-sass/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-sass/dist/index.ts"
+    },
+    "./codemirror-lang-sql": {
+      "types": "./packages/codemirror-lang-sql/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-sql/dist/index.ts"
+    },
+    "./codemirror-lang-sql/dist/index": {
+      "types": "./packages/codemirror-lang-sql/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-sql/dist/index.ts"
+    },
+    "./codemirror-lang-vue": {
+      "types": "./packages/codemirror-lang-vue/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-vue/dist/index.ts"
+    },
+    "./codemirror-lang-vue/dist/index": {
+      "types": "./packages/codemirror-lang-vue/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-vue/dist/index.ts"
+    },
+    "./codemirror-lang-wast": {
+      "types": "./packages/codemirror-lang-wast/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-wast/dist/index.ts"
+    },
+    "./codemirror-lang-wast/dist/index": {
+      "types": "./packages/codemirror-lang-wast/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-wast/dist/index.ts"
+    },
+    "./codemirror-lang-xml": {
+      "types": "./packages/codemirror-lang-xml/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-xml/dist/index.ts"
+    },
+    "./codemirror-lang-xml/dist/index": {
+      "types": "./packages/codemirror-lang-xml/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-xml/dist/index.ts"
+    },
+    "./codemirror-lang-yaml": {
+      "types": "./packages/codemirror-lang-yaml/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-yaml/dist/index.ts"
+    },
+    "./codemirror-lang-yaml/dist/index": {
+      "types": "./packages/codemirror-lang-yaml/dist/index.d.ts",
+      "default": "./packages/codemirror-lang-yaml/dist/index.ts"
+    },
+    "./codemirror-language": {
+      "types": "./packages/codemirror-language/dist/index.d.ts",
+      "default": "./packages/codemirror-language/dist/index.ts"
+    },
+    "./codemirror-language/dist/index": {
+      "types": "./packages/codemirror-language/dist/index.d.ts",
+      "default": "./packages/codemirror-language/dist/index.ts"
+    },
+    "./codemirror-language-data": {
+      "types": "./packages/codemirror-language-data/dist/index.d.ts",
+      "default": "./packages/codemirror-language-data/dist/index.ts"
+    },
+    "./codemirror-language-data/dist/index": {
+      "types": "./packages/codemirror-language-data/dist/index.d.ts",
+      "default": "./packages/codemirror-language-data/dist/index.ts"
+    },
+    "./codemirror-legacy-modes/mode/apl": {
+      "types": "./packages/codemirror-legacy-modes/mode/apl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/apl.ts"
+    },
+    "./codemirror-legacy-modes/mode/asciiarmor": {
+      "types": "./packages/codemirror-legacy-modes/mode/asciiarmor.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/asciiarmor.ts"
+    },
+    "./codemirror-legacy-modes/mode/asn1": {
+      "types": "./packages/codemirror-legacy-modes/mode/asn1.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/asn1.ts"
+    },
+    "./codemirror-legacy-modes/mode/asterisk": {
+      "types": "./packages/codemirror-legacy-modes/mode/asterisk.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/asterisk.ts"
+    },
+    "./codemirror-legacy-modes/mode/brainfuck": {
+      "types": "./packages/codemirror-legacy-modes/mode/brainfuck.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/brainfuck.ts"
+    },
+    "./codemirror-legacy-modes/mode/clike": {
+      "types": "./packages/codemirror-legacy-modes/mode/clike.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/clike.ts"
+    },
+    "./codemirror-legacy-modes/mode/clojure": {
+      "types": "./packages/codemirror-legacy-modes/mode/clojure.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/clojure.ts"
+    },
+    "./codemirror-legacy-modes/mode/cmake": {
+      "types": "./packages/codemirror-legacy-modes/mode/cmake.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/cmake.ts"
+    },
+    "./codemirror-legacy-modes/mode/cobol": {
+      "types": "./packages/codemirror-legacy-modes/mode/cobol.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/cobol.ts"
+    },
+    "./codemirror-legacy-modes/mode/coffeescript": {
+      "types": "./packages/codemirror-legacy-modes/mode/coffeescript.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/coffeescript.ts"
+    },
+    "./codemirror-legacy-modes/mode/commonlisp": {
+      "types": "./packages/codemirror-legacy-modes/mode/commonlisp.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/commonlisp.ts"
+    },
+    "./codemirror-legacy-modes/mode/crystal": {
+      "types": "./packages/codemirror-legacy-modes/mode/crystal.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/crystal.ts"
+    },
+    "./codemirror-legacy-modes/mode/css": {
+      "types": "./packages/codemirror-legacy-modes/mode/css.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/css.ts"
+    },
+    "./codemirror-legacy-modes/mode/cypher": {
+      "types": "./packages/codemirror-legacy-modes/mode/cypher.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/cypher.ts"
+    },
+    "./codemirror-legacy-modes/mode/d": {
+      "types": "./packages/codemirror-legacy-modes/mode/d.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/d.ts"
+    },
+    "./codemirror-legacy-modes/mode/diff": {
+      "types": "./packages/codemirror-legacy-modes/mode/diff.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/diff.ts"
+    },
+    "./codemirror-legacy-modes/mode/dockerfile": {
+      "types": "./packages/codemirror-legacy-modes/mode/dockerfile.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/dockerfile.ts"
+    },
+    "./codemirror-legacy-modes/mode/dtd": {
+      "types": "./packages/codemirror-legacy-modes/mode/dtd.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/dtd.ts"
+    },
+    "./codemirror-legacy-modes/mode/dylan": {
+      "types": "./packages/codemirror-legacy-modes/mode/dylan.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/dylan.ts"
+    },
+    "./codemirror-legacy-modes/mode/ebnf": {
+      "types": "./packages/codemirror-legacy-modes/mode/ebnf.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/ebnf.ts"
+    },
+    "./codemirror-legacy-modes/mode/ecl": {
+      "types": "./packages/codemirror-legacy-modes/mode/ecl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/ecl.ts"
+    },
+    "./codemirror-legacy-modes/mode/eiffel": {
+      "types": "./packages/codemirror-legacy-modes/mode/eiffel.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/eiffel.ts"
+    },
+    "./codemirror-legacy-modes/mode/elm": {
+      "types": "./packages/codemirror-legacy-modes/mode/elm.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/elm.ts"
+    },
+    "./codemirror-legacy-modes/mode/erlang": {
+      "types": "./packages/codemirror-legacy-modes/mode/erlang.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/erlang.ts"
+    },
+    "./codemirror-legacy-modes/mode/factor": {
+      "types": "./packages/codemirror-legacy-modes/mode/factor.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/factor.ts"
+    },
+    "./codemirror-legacy-modes/mode/fcl": {
+      "types": "./packages/codemirror-legacy-modes/mode/fcl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/fcl.ts"
+    },
+    "./codemirror-legacy-modes/mode/forth": {
+      "types": "./packages/codemirror-legacy-modes/mode/forth.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/forth.ts"
+    },
+    "./codemirror-legacy-modes/mode/fortran": {
+      "types": "./packages/codemirror-legacy-modes/mode/fortran.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/fortran.ts"
+    },
+    "./codemirror-legacy-modes/mode/gas": {
+      "types": "./packages/codemirror-legacy-modes/mode/gas.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/gas.ts"
+    },
+    "./codemirror-legacy-modes/mode/gherkin": {
+      "types": "./packages/codemirror-legacy-modes/mode/gherkin.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/gherkin.ts"
+    },
+    "./codemirror-legacy-modes/mode/go": {
+      "types": "./packages/codemirror-legacy-modes/mode/go.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/go.ts"
+    },
+    "./codemirror-legacy-modes/mode/groovy": {
+      "types": "./packages/codemirror-legacy-modes/mode/groovy.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/groovy.ts"
+    },
+    "./codemirror-legacy-modes/mode/haskell": {
+      "types": "./packages/codemirror-legacy-modes/mode/haskell.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/haskell.ts"
+    },
+    "./codemirror-legacy-modes/mode/haxe": {
+      "types": "./packages/codemirror-legacy-modes/mode/haxe.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/haxe.ts"
+    },
+    "./codemirror-legacy-modes/mode/http": {
+      "types": "./packages/codemirror-legacy-modes/mode/http.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/http.ts"
+    },
+    "./codemirror-legacy-modes/mode/idl": {
+      "types": "./packages/codemirror-legacy-modes/mode/idl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/idl.ts"
+    },
+    "./codemirror-legacy-modes/mode/javascript": {
+      "types": "./packages/codemirror-legacy-modes/mode/javascript.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/javascript.ts"
+    },
+    "./codemirror-legacy-modes/mode/jinja2": {
+      "types": "./packages/codemirror-legacy-modes/mode/jinja2.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/jinja2.ts"
+    },
+    "./codemirror-legacy-modes/mode/julia": {
+      "types": "./packages/codemirror-legacy-modes/mode/julia.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/julia.ts"
+    },
+    "./codemirror-legacy-modes/mode/livescript": {
+      "types": "./packages/codemirror-legacy-modes/mode/livescript.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/livescript.ts"
+    },
+    "./codemirror-legacy-modes/mode/lua": {
+      "types": "./packages/codemirror-legacy-modes/mode/lua.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/lua.ts"
+    },
+    "./codemirror-legacy-modes/mode/mathematica": {
+      "types": "./packages/codemirror-legacy-modes/mode/mathematica.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/mathematica.ts"
+    },
+    "./codemirror-legacy-modes/mode/mbox": {
+      "types": "./packages/codemirror-legacy-modes/mode/mbox.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/mbox.ts"
+    },
+    "./codemirror-legacy-modes/mode/mirc": {
+      "types": "./packages/codemirror-legacy-modes/mode/mirc.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/mirc.ts"
+    },
+    "./codemirror-legacy-modes/mode/mllike": {
+      "types": "./packages/codemirror-legacy-modes/mode/mllike.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/mllike.ts"
+    },
+    "./codemirror-legacy-modes/mode/modelica": {
+      "types": "./packages/codemirror-legacy-modes/mode/modelica.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/modelica.ts"
+    },
+    "./codemirror-legacy-modes/mode/mscgen": {
+      "types": "./packages/codemirror-legacy-modes/mode/mscgen.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/mscgen.ts"
+    },
+    "./codemirror-legacy-modes/mode/mumps": {
+      "types": "./packages/codemirror-legacy-modes/mode/mumps.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/mumps.ts"
+    },
+    "./codemirror-legacy-modes/mode/nginx": {
+      "types": "./packages/codemirror-legacy-modes/mode/nginx.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/nginx.ts"
+    },
+    "./codemirror-legacy-modes/mode/nsis": {
+      "types": "./packages/codemirror-legacy-modes/mode/nsis.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/nsis.ts"
+    },
+    "./codemirror-legacy-modes/mode/ntriples": {
+      "types": "./packages/codemirror-legacy-modes/mode/ntriples.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/ntriples.ts"
+    },
+    "./codemirror-legacy-modes/mode/octave": {
+      "types": "./packages/codemirror-legacy-modes/mode/octave.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/octave.ts"
+    },
+    "./codemirror-legacy-modes/mode/oz": {
+      "types": "./packages/codemirror-legacy-modes/mode/oz.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/oz.ts"
+    },
+    "./codemirror-legacy-modes/mode/pascal": {
+      "types": "./packages/codemirror-legacy-modes/mode/pascal.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/pascal.ts"
+    },
+    "./codemirror-legacy-modes/mode/pegjs": {
+      "types": "./packages/codemirror-legacy-modes/mode/pegjs.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/pegjs.ts"
+    },
+    "./codemirror-legacy-modes/mode/perl": {
+      "types": "./packages/codemirror-legacy-modes/mode/perl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/perl.ts"
+    },
+    "./codemirror-legacy-modes/mode/pig": {
+      "types": "./packages/codemirror-legacy-modes/mode/pig.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/pig.ts"
+    },
+    "./codemirror-legacy-modes/mode/powershell": {
+      "types": "./packages/codemirror-legacy-modes/mode/powershell.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/powershell.ts"
+    },
+    "./codemirror-legacy-modes/mode/properties": {
+      "types": "./packages/codemirror-legacy-modes/mode/properties.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/properties.ts"
+    },
+    "./codemirror-legacy-modes/mode/protobuf": {
+      "types": "./packages/codemirror-legacy-modes/mode/protobuf.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/protobuf.ts"
+    },
+    "./codemirror-legacy-modes/mode/pug": {
+      "types": "./packages/codemirror-legacy-modes/mode/pug.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/pug.ts"
+    },
+    "./codemirror-legacy-modes/mode/puppet": {
+      "types": "./packages/codemirror-legacy-modes/mode/puppet.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/puppet.ts"
+    },
+    "./codemirror-legacy-modes/mode/python": {
+      "types": "./packages/codemirror-legacy-modes/mode/python.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/python.ts"
+    },
+    "./codemirror-legacy-modes/mode/q": {
+      "types": "./packages/codemirror-legacy-modes/mode/q.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/q.ts"
+    },
+    "./codemirror-legacy-modes/mode/r": {
+      "types": "./packages/codemirror-legacy-modes/mode/r.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/r.ts"
+    },
+    "./codemirror-legacy-modes/mode/rpm": {
+      "types": "./packages/codemirror-legacy-modes/mode/rpm.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/rpm.ts"
+    },
+    "./codemirror-legacy-modes/mode/ruby": {
+      "types": "./packages/codemirror-legacy-modes/mode/ruby.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/ruby.ts"
+    },
+    "./codemirror-legacy-modes/mode/rust": {
+      "types": "./packages/codemirror-legacy-modes/mode/rust.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/rust.ts"
+    },
+    "./codemirror-legacy-modes/mode/sas": {
+      "types": "./packages/codemirror-legacy-modes/mode/sas.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/sas.ts"
+    },
+    "./codemirror-legacy-modes/mode/sass": {
+      "types": "./packages/codemirror-legacy-modes/mode/sass.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/sass.ts"
+    },
+    "./codemirror-legacy-modes/mode/scheme": {
+      "types": "./packages/codemirror-legacy-modes/mode/scheme.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/scheme.ts"
+    },
+    "./codemirror-legacy-modes/mode/shell": {
+      "types": "./packages/codemirror-legacy-modes/mode/shell.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/shell.ts"
+    },
+    "./codemirror-legacy-modes/mode/sieve": {
+      "types": "./packages/codemirror-legacy-modes/mode/sieve.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/sieve.ts"
+    },
+    "./codemirror-legacy-modes/mode/simple-mode": {
+      "types": "./packages/codemirror-legacy-modes/mode/simple-mode.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/simple-mode.ts"
+    },
+    "./codemirror-legacy-modes/mode/smalltalk": {
+      "types": "./packages/codemirror-legacy-modes/mode/smalltalk.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/smalltalk.ts"
+    },
+    "./codemirror-legacy-modes/mode/solr": {
+      "types": "./packages/codemirror-legacy-modes/mode/solr.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/solr.ts"
+    },
+    "./codemirror-legacy-modes/mode/sparql": {
+      "types": "./packages/codemirror-legacy-modes/mode/sparql.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/sparql.ts"
+    },
+    "./codemirror-legacy-modes/mode/spreadsheet": {
+      "types": "./packages/codemirror-legacy-modes/mode/spreadsheet.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/spreadsheet.ts"
+    },
+    "./codemirror-legacy-modes/mode/sql": {
+      "types": "./packages/codemirror-legacy-modes/mode/sql.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/sql.ts"
+    },
+    "./codemirror-legacy-modes/mode/stex": {
+      "types": "./packages/codemirror-legacy-modes/mode/stex.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/stex.ts"
+    },
+    "./codemirror-legacy-modes/mode/stylus": {
+      "types": "./packages/codemirror-legacy-modes/mode/stylus.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/stylus.ts"
+    },
+    "./codemirror-legacy-modes/mode/swift": {
+      "types": "./packages/codemirror-legacy-modes/mode/swift.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/swift.ts"
+    },
+    "./codemirror-legacy-modes/mode/tcl": {
+      "types": "./packages/codemirror-legacy-modes/mode/tcl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/tcl.ts"
+    },
+    "./codemirror-legacy-modes/mode/textile": {
+      "types": "./packages/codemirror-legacy-modes/mode/textile.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/textile.ts"
+    },
+    "./codemirror-legacy-modes/mode/tiddlywiki": {
+      "types": "./packages/codemirror-legacy-modes/mode/tiddlywiki.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/tiddlywiki.ts"
+    },
+    "./codemirror-legacy-modes/mode/tiki": {
+      "types": "./packages/codemirror-legacy-modes/mode/tiki.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/tiki.ts"
+    },
+    "./codemirror-legacy-modes/mode/toml": {
+      "types": "./packages/codemirror-legacy-modes/mode/toml.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/toml.ts"
+    },
+    "./codemirror-legacy-modes/mode/troff": {
+      "types": "./packages/codemirror-legacy-modes/mode/troff.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/troff.ts"
+    },
+    "./codemirror-legacy-modes/mode/ttcn-cfg": {
+      "types": "./packages/codemirror-legacy-modes/mode/ttcn-cfg.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/ttcn-cfg.ts"
+    },
+    "./codemirror-legacy-modes/mode/ttcn": {
+      "types": "./packages/codemirror-legacy-modes/mode/ttcn.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/ttcn.ts"
+    },
+    "./codemirror-legacy-modes/mode/turtle": {
+      "types": "./packages/codemirror-legacy-modes/mode/turtle.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/turtle.ts"
+    },
+    "./codemirror-legacy-modes/mode/vb": {
+      "types": "./packages/codemirror-legacy-modes/mode/vb.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/vb.ts"
+    },
+    "./codemirror-legacy-modes/mode/vbscript": {
+      "types": "./packages/codemirror-legacy-modes/mode/vbscript.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/vbscript.ts"
+    },
+    "./codemirror-legacy-modes/mode/velocity": {
+      "types": "./packages/codemirror-legacy-modes/mode/velocity.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/velocity.ts"
+    },
+    "./codemirror-legacy-modes/mode/verilog": {
+      "types": "./packages/codemirror-legacy-modes/mode/verilog.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/verilog.ts"
+    },
+    "./codemirror-legacy-modes/mode/vhdl": {
+      "types": "./packages/codemirror-legacy-modes/mode/vhdl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/vhdl.ts"
+    },
+    "./codemirror-legacy-modes/mode/wast": {
+      "types": "./packages/codemirror-legacy-modes/mode/wast.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/wast.ts"
+    },
+    "./codemirror-legacy-modes/mode/webidl": {
+      "types": "./packages/codemirror-legacy-modes/mode/webidl.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/webidl.ts"
+    },
+    "./codemirror-legacy-modes/mode/xml": {
+      "types": "./packages/codemirror-legacy-modes/mode/xml.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/xml.ts"
+    },
+    "./codemirror-legacy-modes/mode/xquery": {
+      "types": "./packages/codemirror-legacy-modes/mode/xquery.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/xquery.ts"
+    },
+    "./codemirror-legacy-modes/mode/yacas": {
+      "types": "./packages/codemirror-legacy-modes/mode/yacas.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/yacas.ts"
+    },
+    "./codemirror-legacy-modes/mode/yaml": {
+      "types": "./packages/codemirror-legacy-modes/mode/yaml.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/yaml.ts"
+    },
+    "./codemirror-legacy-modes/mode/z80": {
+      "types": "./packages/codemirror-legacy-modes/mode/z80.d.ts",
+      "default": "./packages/codemirror-legacy-modes/mode/z80.ts"
+    },
+    "./codemirror-legacy-modes/rollup.config": {
+      "default": "./packages/codemirror-legacy-modes/rollup.config.ts"
+    },
+    "./codemirror-lint": {
+      "types": "./packages/codemirror-lint/dist/index.d.ts",
+      "default": "./packages/codemirror-lint/dist/index.ts"
+    },
+    "./codemirror-lint/dist/index": {
+      "types": "./packages/codemirror-lint/dist/index.d.ts",
+      "default": "./packages/codemirror-lint/dist/index.ts"
+    },
+    "./codemirror-merge": {
+      "types": "./packages/codemirror-merge/dist/index.d.ts",
+      "default": "./packages/codemirror-merge/dist/index.ts"
+    },
+    "./codemirror-merge/dist/index": {
+      "types": "./packages/codemirror-merge/dist/index.d.ts",
+      "default": "./packages/codemirror-merge/dist/index.ts"
+    },
+    "./codemirror-search": {
+      "types": "./packages/codemirror-search/dist/index.d.ts",
+      "default": "./packages/codemirror-search/dist/index.ts"
+    },
+    "./codemirror-search/dist/index": {
+      "types": "./packages/codemirror-search/dist/index.d.ts",
+      "default": "./packages/codemirror-search/dist/index.ts"
+    },
+    "./codemirror-state": {
+      "types": "./packages/codemirror-state/dist/index.d.ts",
+      "default": "./packages/codemirror-state/dist/index.ts"
+    },
+    "./codemirror-state/dist/index": {
+      "types": "./packages/codemirror-state/dist/index.d.ts",
+      "default": "./packages/codemirror-state/dist/index.ts"
+    },
+    "./codemirror-streamparser": {
+      "types": "./packages/codemirror-streamparser/dist/index.d.ts",
+      "default": "./packages/codemirror-streamparser/dist/index.ts"
+    },
+    "./codemirror-streamparser/dist/index": {
+      "types": "./packages/codemirror-streamparser/dist/index.d.ts",
+      "default": "./packages/codemirror-streamparser/dist/index.ts"
+    },
+    "./codemirror-view": {
+      "types": "./packages/codemirror-view/dist/index.d.ts",
+      "default": "./packages/codemirror-view/dist/index.ts"
+    },
+    "./codemirror-view/dist/index": {
+      "types": "./packages/codemirror-view/dist/index.d.ts",
+      "default": "./packages/codemirror-view/dist/index.ts"
+    },
+    "./codemirror-vim": {
+      "types": "./packages/codemirror-vim/dist/index.d.ts",
+      "default": "./packages/codemirror-vim/dist/index.ts"
+    },
+    "./codemirror-vim/dist/index": {
+      "types": "./packages/codemirror-vim/dist/index.d.ts",
+      "default": "./packages/codemirror-vim/dist/index.ts"
+    },
+    "./codemirror-vim-core": {
+      "types": "./packages/codemirror-vim-core/main.d.ts",
+      "default": "./packages/codemirror-vim-core/vim.ts"
+    },
+    "./codemirror-vim-core/vim": {
+      "default": "./packages/codemirror-vim-core/vim.ts"
+    }
+  },
+  "scriptc": {
+    "source": true
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer": "^0.1.0",
+    "@marijn/find-cluster-break": "^1.0.0",
+    "crelt": "^1.0.6",
+    "style-mod": "^4.1.0",
+    "w3c-keyname": "^2.2.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blitzts-projects/codemirror.git"
+  },
+  "blitzts": {
+    "upstream": "CodeMirror / Vim",
+    "packages": 34,
+    "pureTypeScript": true
+  }
+}
