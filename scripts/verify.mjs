@@ -44,12 +44,45 @@ function walkTs(dir, out = []) {
   return out;
 }
 
+function walkNestedManifests(root, dir, rel = "") {
+  const out = [];
+  for (const e of fs.readdirSync(root, { withFileTypes: true })) {
+    if (e.name === "node_modules" || e.name === ".git") continue;
+    const cur = rel ? `${rel}/${e.name}` : e.name;
+    const p = path.join(root, e.name);
+    if (e.isDirectory()) out.push(...walkNestedManifests(p, dir, cur));
+    else if (e.name === "package.json" && rel) out.push(`${dir}/${cur}`);
+  }
+  return out;
+}
+
+function collectJsSpecs(value, pathStr = "") {
+  const out = [];
+  if (Array.isArray(value)) {
+    for (const v of value) out.push(...collectJsSpecs(v, `${pathStr}[]`));
+  } else if (value && typeof value === "object") {
+    for (const [k, v] of Object.entries(value)) {
+      if (/\.(?:[cm]?js)$/.test(k)) out.push(`${pathStr}/${k}`);
+      out.push(...collectJsSpecs(v, `${pathStr}/${k}`));
+    }
+  } else if (typeof value === "string" && /\.(?:[cm]?js)$/.test(value) &&
+    !/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(value) && !value.startsWith("/")) {
+    out.push(`${pathStr}=${value}`);
+  }
+  return out;
+}
+
 const errors = [];
 let rulesChecked = 0;
 let patchLinesChecked = 0;
 
 for (const [name, { dir, pkg }] of pkgs) {
   if (!name.startsWith("@blitzts/")) errors.push(`${dir}: unexpected scope ${name}`);
+  if (pkg.scriptc?.source !== true) errors.push(`${dir}: missing scriptc.source: true`);
+  const nested = walkNestedManifests(path.join(PACKAGES, dir), dir);
+  for (const rel of nested) errors.push(`${rel}: unexpected nested package.json (no scriptc.source)`);
+  const jsRefs = collectJsSpecs(pkg);
+  if (jsRefs.length) errors.push(`${dir}: JS references in manifest: ${jsRefs.join(", ")}`);
   for (const field of ["dependencies", "optionalDependencies", "peerDependencies"]) {
     for (const [dep, range] of Object.entries(pkg[field] || {})) {
       const mapped = pkgs.get(dep);
