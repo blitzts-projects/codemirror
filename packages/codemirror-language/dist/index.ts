@@ -432,9 +432,6 @@ class ParseContext {
         else {
             skipped = skipped.slice();
         }
-        else {
-            skipped = skipped.slice();
-        }
         return new ParseContext(this.parser, newState, fragments, tree, treeLen, viewport, skipped, this.scheduleOn);
     }
     /**
