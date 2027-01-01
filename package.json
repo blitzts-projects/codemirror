@@ -7,7 +7,7 @@
   "scripts": {
     "migrate": "node scripts/migrate.mjs",
     "verify": "node scripts/verify.mjs",
-    "publish:packages": "node scripts/publish.mjs"
+    "publish:packages": "node tools/publish/cli.mjs"
   },
   "license": "MIT"
 }

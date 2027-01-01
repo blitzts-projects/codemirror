@@ -1,0 +1,33 @@
+{
+  "name": "@blitzts/lezer-php",
+  "version": "1.0.6",
+  "description": "Lezer-based PHP grammar",
+  "main": "dist/index.cjs",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer-common": "1.5.6",
+    "@blitzts/lezer-highlight": "1.2.5",
+    "@blitzts/lezer-lr": "1.4.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/lezer/php.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/php",
+    "upstreamVersion": "1.0.6",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@blitzts/codemirror-merge",
+  "version": "6.12.2",
+  "description": "A diff/merge view for CodeMirror",
+  "keywords": [
+    "editor",
+    "code",
+    "diff",
+    "merge"
+  ],
+  "author": {
+    "name": "Marijn Haverbeke",
+    "email": "marijn@haverbeke.berlin",
+    "url": "http://marijnhaverbeke.nl"
+  },
+  "type": "module",
+  "main": "dist/index.cjs",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "types": "dist/index.d.ts",
+  "module": "dist/index.js",
+  "sideEffects": false,
+  "license": "MIT",
+  "dependencies": {
+    "style-mod": "^4.1.0",
+    "@blitzts/codemirror-language": "6.13.1",
+    "@blitzts/codemirror-state": "6.7.6",
+    "@blitzts/codemirror-view": "6.44.2",
+    "@blitzts/lezer-highlight": "1.2.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/codemirror/merge.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@codemirror/merge",
+    "upstreamVersion": "6.12.2",
+    "inlinedPatch": "patches/@codemirror__merge@6.12.2.patch",
+    "scEquivalenceRewrites": 5
+  }
+}
