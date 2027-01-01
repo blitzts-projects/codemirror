@@ -2,13 +2,13 @@
   "name": "@blitzts/lezer-json",
   "version": "1.0.3",
   "description": "lezer-based JSON grammar",
-  "main": "dist/index.cjs",
+  "main": "dist/index.ts",
   "type": "module",
   "exports": {
     "import": "./dist/index.ts",
     "require": "./dist/index.ts"
   },
-  "module": "dist/index.js",
+  "module": "dist/index.ts",
   "types": "dist/index.d.ts",
   "author": "Arun Srinivasan <rulfzid@gmail.com>",
   "license": "MIT",

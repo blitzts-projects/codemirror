@@ -2,13 +2,13 @@
   "name": "@blitzts/lezer-css",
   "version": "1.3.9",
   "description": "lezer-based CSS grammar",
-  "main": "dist/index.cjs",
+  "main": "dist/index.ts",
   "type": "module",
   "exports": {
     "import": "./dist/index.ts",
     "require": "./dist/index.ts"
   },
-  "module": "dist/index.js",
+  "module": "dist/index.ts",
   "types": "dist/index.d.ts",
   "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
   "license": "MIT",

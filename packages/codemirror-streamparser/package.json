@@ -8,13 +8,13 @@
     "url": "http://marijnhaverbeke.nl"
   },
   "type": "module",
-  "main": "dist/index.cjs",
+  "main": "dist/index.ts",
   "exports": {
     "import": "./dist/index.ts",
     "require": "./dist/index.ts"
   },
   "types": "dist/index.d.ts",
-  "module": "dist/index.js",
+  "module": "dist/index.ts",
   "sideEffects": false,
   "license": "MIT",
   "repository": {

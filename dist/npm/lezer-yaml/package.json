@@ -2,13 +2,13 @@
   "name": "@blitzts/lezer-yaml",
   "version": "1.0.4",
   "description": "Lezer-based YAML grammar",
-  "main": "dist/index.cjs",
+  "main": "dist/index.ts",
   "type": "module",
   "exports": {
     "import": "./dist/index.ts",
     "require": "./dist/index.ts"
   },
-  "module": "dist/index.js",
+  "module": "dist/index.ts",
   "types": "dist/index.d.ts",
   "author": "Marijn Haverbeke <marijnh@gmail.com>",
   "license": "MIT",

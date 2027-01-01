@@ -2,13 +2,13 @@
   "name": "@blitzts/lezer-php",
   "version": "1.0.6",
   "description": "Lezer-based PHP grammar",
-  "main": "dist/index.cjs",
+  "main": "dist/index.ts",
   "type": "module",
   "exports": {
     "import": "./dist/index.ts",
     "require": "./dist/index.ts"
   },
-  "module": "dist/index.js",
+  "module": "dist/index.ts",
   "types": "dist/index.d.ts",
   "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
   "license": "MIT",

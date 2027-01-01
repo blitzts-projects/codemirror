@@ -20,6 +20,7 @@
     "upstream": "@lezer/common",
     "upstreamVersion": "1.5.6",
     "inlinedPatch": "patches/@lezer__common@1.5.6.patch",
-    "scEquivalenceRewrites": 31
+    "scEquivalenceRewrites": 31,
+    "tsified": true
   }
 }

@@ -50,7 +50,9 @@ function walk(dir, out = []) {
 }
 
 function toTsSpec(spec) {
-  if (typeof spec !== "string" || !spec.startsWith(".")) return spec;
+  if (typeof spec !== "string") return spec;
+  // Bare package names, absolute paths and URLs are not relative file specs.
+  if (spec.startsWith("/") || /^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(spec)) return spec;
   return JS_RE.test(spec) ? spec.replace(JS_RE, ".ts") : spec;
 }
 
@@ -59,7 +61,7 @@ function rewriteExports(value) {
   if (Array.isArray(value)) return value.map(rewriteExports);
   if (value && typeof value === "object") {
     const out = {};
-    for (const [k, v] of Object.entries(value)) out[k] = rewriteExports(v);
+    for (const [k, v] of Object.entries(value)) out[toTsSpec(k)] = rewriteExports(v);
     return out;
   }
   return value;
@@ -84,36 +86,37 @@ for (const dir of fs.readdirSync(PACKAGES)) {
     (cur.all ||= []).push(f);
     byStem.set(stem, cur);
   }
-  if (byStem.size === 0 && pkg.scriptc?.source) continue;
-
-  let convertedHere = 0;
-  for (const [stem, group] of byStem) {
-    const ts = stem + ".ts";
-    const hasTs = fs.existsSync(ts) || files.includes(ts);
-    if (!hasTs) {
-      let code = fs.readFileSync(group.primary, "utf8");
-      if (group.primary.endsWith(".cjs")) {
-        // lezer-generator CLI: only CJS-twin left, convert its three requires.
-        code = code
-          .replace('const {buildParserFile, GenError} = require("..")', 'import {buildParserFile, GenError} from ".."\nimport {writeFileSync, readFileSync} from "node:fs"')
-          .replace('const {writeFileSync, readFileSync} = require("fs")\n', "");
-      } else {
-        code = normalizeRelativeImports(code);
+  if (byStem.size > 0) {
+    let convertedHere = 0;
+    for (const [stem, group] of byStem) {
+      const ts = stem + ".ts";
+      const hasTs = fs.existsSync(ts) || files.includes(ts);
+      if (!hasTs) {
+        let code = fs.readFileSync(group.primary, "utf8");
+        if (group.primary.endsWith(".cjs")) {
+          // lezer-generator CLI: only CJS-twin left, convert its three requires.
+          code = code
+            .replace('const {buildParserFile, GenError} = require("..")', 'import {buildParserFile, GenError} from ".."\nimport {writeFileSync, readFileSync} from "node:fs"')
+            .replace('const {writeFileSync, readFileSync} = require("fs")\n', "");
+        } else {
+          code = normalizeRelativeImports(code);
+        }
+        if (!dryRun) fs.writeFileSync(ts, code);
+        convertedHere++;
       }
-      if (!dryRun) fs.writeFileSync(ts, code);
-      convertedHere++;
+      for (const f of group.all) {
+        if (!dryRun) fs.rmSync(f, { force: true });
+      }
+      stats.removed += group.all.length;
     }
-    for (const f of group.all) {
-      if (!dryRun) fs.rmSync(f, { force: true });
-    }
-    stats.removed += group.all.length;
+    stats.converted += convertedHere;
+    stats.packages++;
   }
-  stats.converted += convertedHere;
-  stats.packages++;
 
   for (const field of ["main", "module"]) {
     if (typeof pkg[field] === "string") pkg[field] = toTsSpec(pkg[field]);
   }
+  if (Array.isArray(pkg.files)) pkg.files = pkg.files.map(toTsSpec);
   if (pkg.bin) {
     if (typeof pkg.bin === "string") pkg.bin = toTsSpec(pkg.bin);
     else if (typeof pkg.bin === "object") {

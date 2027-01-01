@@ -2,7 +2,7 @@
   "name": "@blitzts/lezer-generator",
   "version": "1.8.1",
   "description": "Parser generator for the incremental lezer parser",
-  "main": "dist/index.cjs",
+  "main": "dist/index.ts",
   "type": "module",
   "exports": {
     ".": {
@@ -22,7 +22,7 @@
       "require": "./dist/rollup-plugin-lezer.ts"
     }
   },
-  "module": "dist/index.js",
+  "module": "dist/index.ts",
   "types": "dist/index.d.ts",
   "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
   "license": "MIT",
