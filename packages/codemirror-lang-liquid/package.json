@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-liquid",
-  "version": "6.3.3",
+  "version": "6.3.4",
   "description": "Liquid template support for the CodeMirror code editor",
   "keywords": [
     "editor",

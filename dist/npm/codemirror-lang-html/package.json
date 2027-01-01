@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-html",
-  "version": "6.4.12",
+  "version": "6.4.13",
   "description": "HTML language support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -22,15 +22,15 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-autocomplete": "6.20.3",
-    "@blitzts/codemirror-lang-css": "6.3.1",
-    "@blitzts/codemirror-lang-javascript": "6.2.5",
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-view": "6.44.2",
-    "@blitzts/lezer-html": "1.3.13",
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-css": "1.3.9"
+    "@blitzts/codemirror-autocomplete": "6.20.4",
+    "@blitzts/codemirror-lang-css": "6.3.2",
+    "@blitzts/codemirror-lang-javascript": "6.2.6",
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-view": "6.44.3",
+    "@blitzts/lezer-html": "1.3.14",
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-css": "1.3.10"
   },
   "repository": {
     "type": "git",

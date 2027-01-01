@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-liquid",
-  "version": "6.3.3",
+  "version": "6.3.4",
   "description": "Liquid template support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -23,14 +23,14 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-view": "6.44.2",
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-autocomplete": "6.20.3",
-    "@blitzts/codemirror-lang-html": "6.4.12",
-    "@blitzts/lezer-lr": "1.4.11",
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-highlight": "1.2.5"
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-view": "6.44.3",
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-autocomplete": "6.20.4",
+    "@blitzts/codemirror-lang-html": "6.4.13",
+    "@blitzts/lezer-lr": "1.4.12",
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-highlight": "1.2.6"
   },
   "repository": {
     "type": "git",

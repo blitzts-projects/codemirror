@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-vim",
-  "version": "6.4.0",
+  "version": "6.4.1",
   "description": "Vim keybindings for CodeMirror 6",
   "keywords": [
     "editor",
@@ -17,14 +17,14 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-vim-core": "0.1.0"
+    "@blitzts/codemirror-vim-core": "0.1.1"
   },
   "peerDependencies": {
-    "@blitzts/codemirror-commands": "6.11.1",
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-search": "6.7.2",
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-view": "6.44.2"
+    "@blitzts/codemirror-commands": "6.11.2",
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-search": "6.7.3",
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-view": "6.44.3"
   },
   "files": [
     "dist",

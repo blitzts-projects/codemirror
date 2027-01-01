@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-view",
-  "version": "6.44.2",
+  "version": "6.44.3",
   "description": "DOM view component for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -25,7 +25,7 @@
     "crelt": "^1.0.6",
     "style-mod": "^4.1.0",
     "w3c-keyname": "^2.2.4",
-    "@blitzts/codemirror-state": "6.7.6"
+    "@blitzts/codemirror-state": "6.7.7"
   },
   "repository": {
     "type": "git",

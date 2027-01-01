@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-legacy-modes",
-  "version": "6.5.5",
+  "version": "6.5.6",
   "description": "Collection of ported legacy language modes for the CodeMirror code editor",
   "keywords": [
     "editor",

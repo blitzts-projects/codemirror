@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/lezer-php",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Lezer-based PHP grammar",
   "main": "dist/index.ts",
   "type": "module",

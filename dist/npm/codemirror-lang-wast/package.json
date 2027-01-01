@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-wast",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "WebAssembly Text Format support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -23,10 +23,10 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/lezer-highlight": "1.2.5",
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-lr": "1.4.11"
+    "@blitzts/lezer-highlight": "1.2.6",
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-lr": "1.4.12"
   },
   "repository": {
     "type": "git",

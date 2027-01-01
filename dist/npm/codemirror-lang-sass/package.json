@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-sass",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "Sass/SCSS language support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -25,11 +25,11 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-lang-css": "6.3.1",
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-sass": "1.1.0"
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-lang-css": "6.3.2",
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-sass": "1.1.1"
   },
   "repository": {
     "type": "git",

@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-merge",
-  "version": "6.12.2",
+  "version": "6.12.3",
   "description": "A diff/merge view for CodeMirror",
   "keywords": [
     "editor",

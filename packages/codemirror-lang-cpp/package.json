@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-cpp",
-  "version": "6.0.3",
+  "version": "6.0.4",
   "description": "C++ language support for the CodeMirror code editor",
   "keywords": [
     "editor",

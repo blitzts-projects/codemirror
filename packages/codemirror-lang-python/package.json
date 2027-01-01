@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-python",
-  "version": "6.2.1",
+  "version": "6.2.2",
   "description": "Python language support for the CodeMirror code editor",
   "keywords": [
     "editor",

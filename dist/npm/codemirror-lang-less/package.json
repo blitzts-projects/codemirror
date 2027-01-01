@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-less",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "Less support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -23,11 +23,11 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/lezer-highlight": "1.2.5",
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-lang-css": "6.3.1",
-    "@blitzts/lezer-lr": "1.4.11",
-    "@blitzts/lezer-common": "1.5.6"
+    "@blitzts/lezer-highlight": "1.2.6",
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-lang-css": "6.3.2",
+    "@blitzts/lezer-lr": "1.4.12",
+    "@blitzts/lezer-common": "1.5.7"
   },
   "repository": {
     "type": "git",

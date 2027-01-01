@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-language-data",
-  "version": "6.5.2",
+  "version": "6.5.3",
   "description": "Language metadata and dynamic loading for the CodeMirror code editor",
   "keywords": [
     "editor",

@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/lezer-go",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Lezer-based Go grammar",
   "main": "dist/index.ts",
   "type": "module",

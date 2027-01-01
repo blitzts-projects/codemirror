@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-java",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "Java language support for the CodeMirror code editor",
   "keywords": [
     "editor",

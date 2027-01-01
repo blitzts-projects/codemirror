@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/lezer-json",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "lezer-based JSON grammar",
   "main": "dist/index.ts",
   "type": "module",

@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-merge",
-  "version": "6.12.2",
+  "version": "6.12.3",
   "description": "A diff/merge view for CodeMirror",
   "keywords": [
     "editor",
@@ -25,10 +25,10 @@
   "license": "MIT",
   "dependencies": {
     "style-mod": "^4.1.0",
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-view": "6.44.2",
-    "@blitzts/lezer-highlight": "1.2.5"
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-view": "6.44.3",
+    "@blitzts/lezer-highlight": "1.2.6"
   },
   "repository": {
     "type": "git",

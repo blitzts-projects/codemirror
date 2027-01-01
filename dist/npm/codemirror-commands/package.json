@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-commands",
-  "version": "6.11.1",
+  "version": "6.11.2",
   "description": "Collection of editing commands for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -22,10 +22,10 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-view": "6.44.2",
-    "@blitzts/lezer-common": "1.5.6"
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-view": "6.44.3",
+    "@blitzts/lezer-common": "1.5.7"
   },
   "repository": {
     "type": "git",

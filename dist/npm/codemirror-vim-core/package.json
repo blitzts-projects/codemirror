@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-vim-core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Editor-agnostic vim engine shared by @replit/codemirror-vim (CodeMirror 6) and cm5-vim (CodeMirror 5)",
   "author": {
     "name": "Yunchi Luo",

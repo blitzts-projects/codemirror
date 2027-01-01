@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-angular",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Angular Template language support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -22,12 +22,12 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/codemirror-lang-html": "6.4.12",
-    "@blitzts/codemirror-lang-javascript": "6.2.5",
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-highlight": "1.2.5",
-    "@blitzts/lezer-lr": "1.4.11"
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/codemirror-lang-html": "6.4.13",
+    "@blitzts/codemirror-lang-javascript": "6.2.6",
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-highlight": "1.2.6",
+    "@blitzts/lezer-lr": "1.4.12"
   },
   "repository": {
     "type": "git",

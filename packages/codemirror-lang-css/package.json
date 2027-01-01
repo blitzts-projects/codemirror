@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-css",
-  "version": "6.3.1",
+  "version": "6.3.2",
   "description": "CSS language support for the CodeMirror code editor",
   "keywords": [
     "editor",

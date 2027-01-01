@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-sql",
-  "version": "6.10.0",
+  "version": "6.10.1",
   "description": "SQL language support for the CodeMirror code editor",
   "keywords": [
     "editor",

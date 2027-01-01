@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-language",
-  "version": "6.13.1",
+  "version": "6.13.2",
   "description": "Language support infrastructure for the CodeMirror code editor",
   "keywords": [
     "editor",

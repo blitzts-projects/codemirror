@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-angular",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Angular Template language support for the CodeMirror code editor",
   "keywords": [
     "editor",

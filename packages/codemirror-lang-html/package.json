@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-html",
-  "version": "6.4.12",
+  "version": "6.4.13",
   "description": "HTML language support for the CodeMirror code editor",
   "keywords": [
     "editor",

@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-state",
-  "version": "6.7.6",
+  "version": "6.7.7",
   "description": "Editor state data structures for the CodeMirror code editor",
   "keywords": [
     "editor",

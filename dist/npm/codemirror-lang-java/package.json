@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-java",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "Java language support for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -22,8 +22,8 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-language": "6.13.1",
-    "@blitzts/lezer-java": "1.1.5"
+    "@blitzts/codemirror-language": "6.13.2",
+    "@blitzts/lezer-java": "1.1.6"
   },
   "repository": {
     "type": "git",

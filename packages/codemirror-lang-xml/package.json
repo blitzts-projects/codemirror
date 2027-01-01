@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-lang-xml",
-  "version": "6.1.0",
+  "version": "6.1.1",
   "description": "XML language support for the CodeMirror code editor",
   "keywords": [
     "editor",

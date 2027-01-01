@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-legacy-modes",
-  "version": "6.5.5",
+  "version": "6.5.6",
   "description": "Collection of ported legacy language modes for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -23,7 +23,7 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
-    "@blitzts/codemirror-streamparser": "6.0.0"
+    "@blitzts/codemirror-streamparser": "6.0.1"
   },
   "repository": {
     "type": "git",

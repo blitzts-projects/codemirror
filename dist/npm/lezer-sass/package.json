@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/lezer-sass",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Lezer-based Sass/SCSS grammar",
   "main": "dist/index.ts",
   "type": "module",
@@ -13,9 +13,9 @@
   "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
   "license": "MIT",
   "dependencies": {
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-lr": "1.4.11",
-    "@blitzts/lezer-highlight": "1.2.5"
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-lr": "1.4.12",
+    "@blitzts/lezer-highlight": "1.2.6"
   },
   "repository": {
     "type": "git",

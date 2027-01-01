@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-autocomplete",
-  "version": "6.20.3",
+  "version": "6.20.4",
   "description": "Autocompletion for the CodeMirror code editor",
   "keywords": [
     "editor",

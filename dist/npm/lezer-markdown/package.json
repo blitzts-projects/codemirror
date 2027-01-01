@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/lezer-markdown",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "Incremental Markdown parser that consumes and emits Lezer trees",
   "main": "dist/index.ts",
   "type": "module",
@@ -13,8 +13,8 @@
   "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
   "license": "MIT",
   "dependencies": {
-    "@blitzts/lezer-common": "1.5.6",
-    "@blitzts/lezer-highlight": "1.2.5"
+    "@blitzts/lezer-common": "1.5.7",
+    "@blitzts/lezer-highlight": "1.2.6"
   },
   "repository": {
     "type": "git",

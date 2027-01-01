@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/codemirror-search",
-  "version": "6.7.2",
+  "version": "6.7.3",
   "description": "Search functionality for the CodeMirror code editor",
   "keywords": [
     "editor",
@@ -23,8 +23,8 @@
   "license": "MIT",
   "dependencies": {
     "crelt": "^1.0.5",
-    "@blitzts/codemirror-state": "6.7.6",
-    "@blitzts/codemirror-view": "6.44.2"
+    "@blitzts/codemirror-state": "6.7.7",
+    "@blitzts/codemirror-view": "6.44.3"
   },
   "repository": {
     "type": "git",

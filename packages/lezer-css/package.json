@@ -1,6 +1,6 @@
 {
   "name": "@blitzts/lezer-css",
-  "version": "1.3.9",
+  "version": "1.3.10",
   "description": "lezer-based CSS grammar",
   "main": "dist/index.ts",
   "type": "module",
