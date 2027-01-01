@@ -1,9 +1,9 @@
-import { Input, Parser, TreeFragment, SyntaxNode, Tree, NodeProp, NodeType } from '@lezer/common';
-import { LRParser, ParserConfig } from '@lezer/lr';
+import { Input, Parser, TreeFragment, SyntaxNode, Tree, NodeProp, NodeType } from '@blitzts/lezer/common';
+import { LRParser, ParserConfig } from '@blitzts/lezer/lr';
 import * as _codemirror_state from '@codemirror/state';
 import { Text, Facet, Extension, EditorState, StateField, Range } from '@codemirror/state';
 import { EditorView, Command, BlockInfo, ViewUpdate, KeyBinding, DecorationSet, Decoration } from '@codemirror/view';
-import { Highlighter, Tag } from '@lezer/highlight';
+import { Highlighter, Tag } from '@blitzts/lezer/highlight';
 import { StyleModule, StyleSpec } from 'style-mod';
 import { StreamParser as StreamParser$1 } from '@codemirror/streamparser';
 export { StringStream } from '@codemirror/streamparser';

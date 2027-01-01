@@ -1,4 +1,4 @@
-import { parser } from '../../lezer-rust/dist/index.ts';
+import { parser } from '@blitzts/lezer/rust';
 import { LRLanguage, indentNodeProp, continuedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 
 /**

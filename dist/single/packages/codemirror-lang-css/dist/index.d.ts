@@ -1,6 +1,6 @@
 import { LRLanguage, LanguageSupport } from '@codemirror/language';
 import { CompletionSource } from '@codemirror/autocomplete';
-import { SyntaxNodeRef } from '@lezer/common';
+import { SyntaxNodeRef } from '@blitzts/lezer/common';
 
 /**
 Create a completion source for a CSS dialect, providing a

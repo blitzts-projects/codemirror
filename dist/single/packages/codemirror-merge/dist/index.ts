@@ -2,7 +2,7 @@ import { EditorView, ViewPlugin, gutter, Decoration, GutterMarker, WidgetType } 
 import { Facet, StateEffect, StateField, EditorSelection, Prec, RangeSet, RangeSetBuilder, Compartment, EditorState, ChangeSet, Text } from '../../codemirror-state/dist/index.ts';
 import { StyleModule } from 'style-mod';
 import { language, highlightingFor } from '../../codemirror-language/dist/index.ts';
-import { highlightTree } from '../../lezer-highlight/dist/index.ts';
+import { highlightTree } from '@blitzts/lezer/highlight';
 
 // This algorithm was heavily inspired by Neil Fraser's
 // diff-match-patch library. See https://github.com/google/diff-match-patch/

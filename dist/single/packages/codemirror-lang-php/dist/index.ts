@@ -1,5 +1,5 @@
-import { parser } from '../../lezer-php/dist/index.ts';
-import { parseMixed } from '../../lezer-common/dist/index.ts';
+import { parser } from '@blitzts/lezer/php';
+import { parseMixed } from '@blitzts/lezer/common';
 import { html } from '../../codemirror-lang-html/dist/index.ts';
 import { LRLanguage, indentNodeProp, continuedIndent, delimitedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 

@@ -2,9 +2,9 @@ import { EditorSelection, countColumn, Prec, EditorState } from '../../codemirro
 import { EditorView, keymap } from '../../codemirror-view/dist/index.ts';
 import { defineLanguageFacet, foldNodeProp, indentNodeProp, languageDataProp, foldService, syntaxTree, Language, LanguageDescription, ParseContext, indentUnit, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 import { CompletionContext } from '../../codemirror-autocomplete/dist/index.ts';
-import { parser, GFM, Subscript, Superscript, Emoji, MarkdownParser, parseCode } from '../../lezer-markdown/dist/index.ts';
+import { parser, GFM, Subscript, Superscript, Emoji, MarkdownParser, parseCode } from '@blitzts/lezer/markdown';
 import { html, htmlCompletionSource } from '../../codemirror-lang-html/dist/index.ts';
-import { NodeProp } from '../../lezer-common/dist/index.ts';
+import { NodeProp } from '@blitzts/lezer/common';
 
 const data = /*@__PURE__*/defineLanguageFacet({ commentTokens: { block: { open: "<!--", close: "-->" } } });
 const headingProp = /** @type {NodeProp<unknown>} */ (/*@__PURE__*/new NodeProp());

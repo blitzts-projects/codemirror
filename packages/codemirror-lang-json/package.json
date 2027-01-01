@@ -23,7 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "@blitzts/codemirror-language": "workspace:*",
-    "@blitzts/lezer-json": "workspace:*"
+    "@blitzts/lezer": "^0.1.0"
   },
   "repository": {
     "type": "git",

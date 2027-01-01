@@ -1,5 +1,5 @@
 import * as _codemirror_state from '@codemirror/state';
-import { Parser } from '@lezer/common';
+import { Parser } from '@blitzts/lezer/common';
 import { LRLanguage, LanguageSupport } from '@codemirror/language';
 import { CompletionContext, CompletionResult } from '@codemirror/autocomplete';
 

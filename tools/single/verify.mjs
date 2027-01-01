@@ -24,6 +24,7 @@ if (pkg.scriptc?.source !== true) errors.push("missing scriptc.source: true");
 if (Object.values(pkg.dependencies || {}).some((v) => String(v).startsWith("workspace:"))) {
   errors.push("workspace:* dependency in single package");
 }
+if (!pkg.dependencies?.["@blitzts/lezer"]) errors.push("missing @blitzts/lezer dependency");
 const files = walk(OUT);
 const js = files.filter((f) => /\.(?:[cm]?js)$/.test(f));
 if (js.length) errors.push(`${js.length} JS files`);
@@ -45,7 +46,9 @@ for (const f of files) {
   const code = fs.readFileSync(f, "utf8");
   for (const m of code.matchAll(IMPORT_RE)) {
     const spec = m[2];
-    if (/^(?:@codemirror|@lezer|@replit)\//.test(spec)) {
+    if (/^@blitzts\/lezer\//.test(spec)) {
+      // External private package @blitzts/lezer (published separately).
+    } else if (/^(?:@codemirror|@lezer|@replit)\//.test(spec)) {
       errors.push(`${path.relative(OUT, f)}: unresolved upstream import ${spec}`);
     } else if (spec.startsWith(".")) {
       importsChecked++;

@@ -1,4 +1,4 @@
-import { parser } from '../../lezer-xml/dist/index.ts';
+import { parser } from '@blitzts/lezer/xml';
 import { syntaxTree, LRLanguage, indentNodeProp, foldNodeProp, bracketMatchingHandle, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 import { EditorSelection } from '../../codemirror-state/dist/index.ts';
 import { EditorView } from '../../codemirror-view/dist/index.ts';

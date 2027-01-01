@@ -1,7 +1,7 @@
 import * as _codemirror_state from '@codemirror/state';
 import { EditorState, ChangeDesc, TransactionSpec, Transaction, StateCommand, Facet, Extension, StateEffect } from '@codemirror/state';
 import { EditorView, Rect, KeyBinding, Command } from '@codemirror/view';
-import * as _lezer_common from '@lezer/common';
+import * as _lezer_common from '@blitzts/lezer/common';
 
 /**
 Objects type used to represent individual completions.

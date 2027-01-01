@@ -26,8 +26,7 @@
     "@blitzts/codemirror-language": "workspace:*",
     "@blitzts/codemirror-state": "workspace:*",
     "@blitzts/codemirror-view": "workspace:*",
-    "@blitzts/lezer-common": "workspace:*",
-    "@blitzts/lezer-xml": "workspace:*"
+    "@blitzts/lezer": "^0.1.0"
   },
   "repository": {
     "type": "git",

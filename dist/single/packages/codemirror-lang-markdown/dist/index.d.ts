@@ -2,7 +2,7 @@ import * as _codemirror_state from '@codemirror/state';
 import { StateCommand } from '@codemirror/state';
 import { KeyBinding } from '@codemirror/view';
 import { Language, LanguageSupport, LanguageDescription } from '@codemirror/language';
-import { MarkdownExtension } from '@lezer/markdown';
+import { MarkdownExtension } from '@blitzts/lezer/markdown';
 
 /**
 Language support for strict CommonMark.

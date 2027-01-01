@@ -25,8 +25,7 @@
     "@blitzts/codemirror-autocomplete": "workspace:*",
     "@blitzts/codemirror-language": "workspace:*",
     "@blitzts/codemirror-state": "workspace:*",
-    "@blitzts/lezer-common": "workspace:*",
-    "@blitzts/lezer-go": "workspace:*"
+    "@blitzts/lezer": "^0.1.0"
   },
   "repository": {
     "type": "git",

@@ -1,8 +1,8 @@
 import { syntaxTree, LRLanguage, indentNodeProp, delimitedIndent, foldNodeProp, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 import { html } from '../../codemirror-lang-html/dist/index.ts';
-import { styleTags, tags } from '../../lezer-highlight/dist/index.ts';
-import { parseMixed } from '../../lezer-common/dist/index.ts';
-import { ExternalTokenizer, LRParser } from '../../lezer-lr/dist/index.ts';
+import { styleTags, tags } from '@blitzts/lezer/highlight';
+import { parseMixed } from '@blitzts/lezer/common';
+import { ExternalTokenizer, LRParser } from '@blitzts/lezer/lr';
 import { EditorSelection } from '../../codemirror-state/dist/index.ts';
 import { EditorView } from '../../codemirror-view/dist/index.ts';
 

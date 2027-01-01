@@ -1,6 +1,6 @@
-import { parser } from '../../lezer-css/dist/index.ts';
+import { parser } from '@blitzts/lezer/css';
 import { syntaxTree, LRLanguage, indentNodeProp, continuedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
-import { NodeWeakMap, IterMode } from '../../lezer-common/dist/index.ts';
+import { NodeWeakMap, IterMode } from '@blitzts/lezer/common';
 
 let _properties = null;
 function properties() {

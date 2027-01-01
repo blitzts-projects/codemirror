@@ -1,4 +1,4 @@
-import { parser } from '../../lezer-json/dist/index.ts';
+import { parser } from '@blitzts/lezer/json';
 import { LRLanguage, indentNodeProp, continuedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 
 /**

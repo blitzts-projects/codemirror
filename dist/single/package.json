@@ -1,7 +1,7 @@
 {
   "name": "@blitzts/codemirror",
-  "version": "0.1.0",
-  "description": "Pure TypeScript source packages for CodeMirror 6, Lezer and Vim, with all OpenIDEA/ScriptC patches inlined",
+  "version": "0.2.0",
+  "description": "Pure TypeScript source packages for CodeMirror 6 and Vim, with all OpenIDEA/ScriptC patches inlined; Lezer is published separately as @blitzts/lezer",
   "type": "module",
   "exports": {
     "./codemirror-autocomplete": {
@@ -681,228 +681,6 @@
     },
     "./codemirror-vim-core/vim": {
       "default": "./packages/codemirror-vim-core/vim.ts"
-    },
-    "./lezer-common": {
-      "types": "./packages/lezer-common/dist/index.d.ts",
-      "default": "./packages/lezer-common/dist/index.ts"
-    },
-    "./lezer-common/dist/index": {
-      "types": "./packages/lezer-common/dist/index.d.ts",
-      "default": "./packages/lezer-common/dist/index.ts"
-    },
-    "./lezer-common/dist/mix": {
-      "default": "./packages/lezer-common/dist/mix.ts"
-    },
-    "./lezer-common/dist/parse": {
-      "default": "./packages/lezer-common/dist/parse.ts"
-    },
-    "./lezer-common/dist/tree": {
-      "default": "./packages/lezer-common/dist/tree.ts"
-    },
-    "./lezer-cpp": {
-      "types": "./packages/lezer-cpp/dist/index.d.ts",
-      "default": "./packages/lezer-cpp/dist/index.ts"
-    },
-    "./lezer-cpp/dist/index": {
-      "types": "./packages/lezer-cpp/dist/index.d.ts",
-      "default": "./packages/lezer-cpp/dist/index.ts"
-    },
-    "./lezer-cpp/rollup.config": {
-      "default": "./packages/lezer-cpp/rollup.config.ts"
-    },
-    "./lezer-css": {
-      "types": "./packages/lezer-css/dist/index.d.ts",
-      "default": "./packages/lezer-css/dist/index.ts"
-    },
-    "./lezer-css/dist/index": {
-      "types": "./packages/lezer-css/dist/index.d.ts",
-      "default": "./packages/lezer-css/dist/index.ts"
-    },
-    "./lezer-css/rollup.config": {
-      "default": "./packages/lezer-css/rollup.config.ts"
-    },
-    "./lezer-generator": {
-      "types": "./packages/lezer-generator/dist/index.d.ts",
-      "default": "./packages/lezer-generator/dist/index.ts"
-    },
-    "./lezer-generator/dist/index": {
-      "types": "./packages/lezer-generator/dist/index.d.ts",
-      "default": "./packages/lezer-generator/dist/index.ts"
-    },
-    "./lezer-generator/dist/rollup-plugin-lezer": {
-      "types": "./packages/lezer-generator/dist/rollup-plugin-lezer.d.ts",
-      "default": "./packages/lezer-generator/dist/rollup-plugin-lezer.ts"
-    },
-    "./lezer-generator/dist/test": {
-      "types": "./packages/lezer-generator/dist/test.d.ts",
-      "default": "./packages/lezer-generator/dist/test.ts"
-    },
-    "./lezer-go": {
-      "types": "./packages/lezer-go/dist/index.d.ts",
-      "default": "./packages/lezer-go/dist/index.ts"
-    },
-    "./lezer-go/dist/index": {
-      "types": "./packages/lezer-go/dist/index.d.ts",
-      "default": "./packages/lezer-go/dist/index.ts"
-    },
-    "./lezer-go/rollup.config": {
-      "default": "./packages/lezer-go/rollup.config.ts"
-    },
-    "./lezer-highlight": {
-      "types": "./packages/lezer-highlight/dist/index.d.ts",
-      "default": "./packages/lezer-highlight/dist/index.ts"
-    },
-    "./lezer-highlight/dist/index": {
-      "types": "./packages/lezer-highlight/dist/index.d.ts",
-      "default": "./packages/lezer-highlight/dist/index.ts"
-    },
-    "./lezer-html": {
-      "types": "./packages/lezer-html/dist/index.d.ts",
-      "default": "./packages/lezer-html/dist/index.ts"
-    },
-    "./lezer-html/dist/index": {
-      "types": "./packages/lezer-html/dist/index.d.ts",
-      "default": "./packages/lezer-html/dist/index.ts"
-    },
-    "./lezer-html/rollup.config": {
-      "default": "./packages/lezer-html/rollup.config.ts"
-    },
-    "./lezer-java": {
-      "types": "./packages/lezer-java/dist/index.d.ts",
-      "default": "./packages/lezer-java/dist/index.ts"
-    },
-    "./lezer-java/dist/index": {
-      "types": "./packages/lezer-java/dist/index.d.ts",
-      "default": "./packages/lezer-java/dist/index.ts"
-    },
-    "./lezer-java/rollup.config": {
-      "default": "./packages/lezer-java/rollup.config.ts"
-    },
-    "./lezer-javascript": {
-      "types": "./packages/lezer-javascript/dist/index.d.ts",
-      "default": "./packages/lezer-javascript/dist/index.ts"
-    },
-    "./lezer-javascript/dist/index": {
-      "types": "./packages/lezer-javascript/dist/index.d.ts",
-      "default": "./packages/lezer-javascript/dist/index.ts"
-    },
-    "./lezer-javascript/rollup.config": {
-      "default": "./packages/lezer-javascript/rollup.config.ts"
-    },
-    "./lezer-json": {
-      "types": "./packages/lezer-json/dist/index.d.ts",
-      "default": "./packages/lezer-json/dist/index.ts"
-    },
-    "./lezer-json/dist/index": {
-      "types": "./packages/lezer-json/dist/index.d.ts",
-      "default": "./packages/lezer-json/dist/index.ts"
-    },
-    "./lezer-json/rollup.config": {
-      "default": "./packages/lezer-json/rollup.config.ts"
-    },
-    "./lezer-lr": {
-      "types": "./packages/lezer-lr/dist/index.d.ts",
-      "default": "./packages/lezer-lr/dist/index.ts"
-    },
-    "./lezer-lr/dist/constants": {
-      "types": "./packages/lezer-lr/dist/constants.d.ts",
-      "default": "./packages/lezer-lr/dist/constants.ts"
-    },
-    "./lezer-lr/dist/decode": {
-      "default": "./packages/lezer-lr/dist/decode.ts"
-    },
-    "./lezer-lr/dist/index": {
-      "types": "./packages/lezer-lr/dist/index.d.ts",
-      "default": "./packages/lezer-lr/dist/index.ts"
-    },
-    "./lezer-lr/dist/parse": {
-      "default": "./packages/lezer-lr/dist/parse.ts"
-    },
-    "./lezer-lr/dist/stack": {
-      "default": "./packages/lezer-lr/dist/stack.ts"
-    },
-    "./lezer-lr/dist/token": {
-      "default": "./packages/lezer-lr/dist/token.ts"
-    },
-    "./lezer-markdown": {
-      "types": "./packages/lezer-markdown/dist/index.d.ts",
-      "default": "./packages/lezer-markdown/dist/index.ts"
-    },
-    "./lezer-markdown/bin/build-readme": {
-      "default": "./packages/lezer-markdown/bin/build-readme.ts"
-    },
-    "./lezer-markdown/build": {
-      "default": "./packages/lezer-markdown/build.ts"
-    },
-    "./lezer-markdown/dist/index": {
-      "types": "./packages/lezer-markdown/dist/index.d.ts",
-      "default": "./packages/lezer-markdown/dist/index.ts"
-    },
-    "./lezer-php": {
-      "types": "./packages/lezer-php/dist/index.d.ts",
-      "default": "./packages/lezer-php/dist/index.ts"
-    },
-    "./lezer-php/dist/index": {
-      "types": "./packages/lezer-php/dist/index.d.ts",
-      "default": "./packages/lezer-php/dist/index.ts"
-    },
-    "./lezer-php/rollup.config": {
-      "default": "./packages/lezer-php/rollup.config.ts"
-    },
-    "./lezer-python": {
-      "types": "./packages/lezer-python/dist/index.d.ts",
-      "default": "./packages/lezer-python/dist/index.ts"
-    },
-    "./lezer-python/dist/index": {
-      "types": "./packages/lezer-python/dist/index.d.ts",
-      "default": "./packages/lezer-python/dist/index.ts"
-    },
-    "./lezer-python/rollup.config": {
-      "default": "./packages/lezer-python/rollup.config.ts"
-    },
-    "./lezer-rust": {
-      "types": "./packages/lezer-rust/dist/index.d.ts",
-      "default": "./packages/lezer-rust/dist/index.ts"
-    },
-    "./lezer-rust/dist/index": {
-      "types": "./packages/lezer-rust/dist/index.d.ts",
-      "default": "./packages/lezer-rust/dist/index.ts"
-    },
-    "./lezer-rust/rollup.config": {
-      "default": "./packages/lezer-rust/rollup.config.ts"
-    },
-    "./lezer-sass": {
-      "types": "./packages/lezer-sass/dist/index.d.ts",
-      "default": "./packages/lezer-sass/dist/index.ts"
-    },
-    "./lezer-sass/dist/index": {
-      "types": "./packages/lezer-sass/dist/index.d.ts",
-      "default": "./packages/lezer-sass/dist/index.ts"
-    },
-    "./lezer-sass/rollup.config": {
-      "default": "./packages/lezer-sass/rollup.config.ts"
-    },
-    "./lezer-xml": {
-      "types": "./packages/lezer-xml/dist/index.d.ts",
-      "default": "./packages/lezer-xml/dist/index.ts"
-    },
-    "./lezer-xml/dist/index": {
-      "types": "./packages/lezer-xml/dist/index.d.ts",
-      "default": "./packages/lezer-xml/dist/index.ts"
-    },
-    "./lezer-xml/rollup.config": {
-      "default": "./packages/lezer-xml/rollup.config.ts"
-    },
-    "./lezer-yaml": {
-      "types": "./packages/lezer-yaml/dist/index.d.ts",
-      "default": "./packages/lezer-yaml/dist/index.ts"
-    },
-    "./lezer-yaml/dist/index": {
-      "types": "./packages/lezer-yaml/dist/index.d.ts",
-      "default": "./packages/lezer-yaml/dist/index.ts"
-    },
-    "./lezer-yaml/rollup.config": {
-      "default": "./packages/lezer-yaml/rollup.config.ts"
     }
   },
   "scriptc": {
@@ -911,6 +689,7 @@
   "sideEffects": false,
   "license": "MIT",
   "dependencies": {
+    "@blitzts/lezer": "^0.1.0",
     "@marijn/find-cluster-break": "^1.0.0",
     "crelt": "^1.0.6",
     "style-mod": "^4.1.0",
@@ -924,8 +703,8 @@
     "url": "git+https://github.com/blitzts-projects/codemirror.git"
   },
   "blitzts": {
-    "upstream": "CodeMirror / Lezer / Vim",
-    "packages": 52,
+    "upstream": "CodeMirror / Vim",
+    "packages": 34,
     "pureTypeScript": true
   }
 }

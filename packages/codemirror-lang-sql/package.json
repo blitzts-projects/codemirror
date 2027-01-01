@@ -23,11 +23,9 @@
   "license": "MIT",
   "dependencies": {
     "@blitzts/codemirror-autocomplete": "workspace:*",
-    "@blitzts/lezer-common": "workspace:*",
-    "@blitzts/lezer-highlight": "workspace:*",
     "@blitzts/codemirror-language": "workspace:*",
     "@blitzts/codemirror-state": "workspace:*",
-    "@blitzts/lezer-lr": "workspace:*"
+    "@blitzts/lezer": "^0.1.0"
   },
   "repository": {
     "type": "git",

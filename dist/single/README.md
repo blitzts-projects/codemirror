@@ -1,6 +1,7 @@
-# @blitzts/codemirror@0.1.0
+# @blitzts/codemirror@0.2.0
 
 Pure TypeScript source release (0 JS/CJS/MJS files) with every historical OpenIDEA/ScriptC patch inlined.
+Lezer packages are published separately as `@blitzts/lezer`.
 
 ## Install
 
@@ -48,21 +49,3 @@ pnpm add "git+https://github.com/blitzts-projects/codemirror.git#<tag>"
 | `@blitzts/codemirror/codemirror-view` | `packages/codemirror-view/dist/index.ts` |
 | `@blitzts/codemirror/codemirror-vim` | `packages/codemirror-vim/dist/index.ts` |
 | `@blitzts/codemirror/codemirror-vim-core` | `packages/codemirror-vim-core/vim.ts` |
-| `@blitzts/codemirror/lezer-common` | `packages/lezer-common/dist/index.ts` |
-| `@blitzts/codemirror/lezer-cpp` | `packages/lezer-cpp/dist/index.ts` |
-| `@blitzts/codemirror/lezer-css` | `packages/lezer-css/dist/index.ts` |
-| `@blitzts/codemirror/lezer-generator` | `packages/lezer-generator/dist/index.ts` |
-| `@blitzts/codemirror/lezer-go` | `packages/lezer-go/dist/index.ts` |
-| `@blitzts/codemirror/lezer-highlight` | `packages/lezer-highlight/dist/index.ts` |
-| `@blitzts/codemirror/lezer-html` | `packages/lezer-html/dist/index.ts` |
-| `@blitzts/codemirror/lezer-java` | `packages/lezer-java/dist/index.ts` |
-| `@blitzts/codemirror/lezer-javascript` | `packages/lezer-javascript/dist/index.ts` |
-| `@blitzts/codemirror/lezer-json` | `packages/lezer-json/dist/index.ts` |
-| `@blitzts/codemirror/lezer-lr` | `packages/lezer-lr/dist/index.ts` |
-| `@blitzts/codemirror/lezer-markdown` | `packages/lezer-markdown/dist/index.ts` |
-| `@blitzts/codemirror/lezer-php` | `packages/lezer-php/dist/index.ts` |
-| `@blitzts/codemirror/lezer-python` | `packages/lezer-python/dist/index.ts` |
-| `@blitzts/codemirror/lezer-rust` | `packages/lezer-rust/dist/index.ts` |
-| `@blitzts/codemirror/lezer-sass` | `packages/lezer-sass/dist/index.ts` |
-| `@blitzts/codemirror/lezer-xml` | `packages/lezer-xml/dist/index.ts` |
-| `@blitzts/codemirror/lezer-yaml` | `packages/lezer-yaml/dist/index.ts` |

@@ -1,7 +1,7 @@
-import { parser } from '../../lezer-go/dist/index.ts';
+import { parser } from '@blitzts/lezer/go';
 import { syntaxTree, LRLanguage, indentNodeProp, continuedIndent, flatIndent, delimitedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 import { snippetCompletion, ifNotIn, completeFromList } from '../../codemirror-autocomplete/dist/index.ts';
-import { NodeWeakMap, IterMode } from '../../lezer-common/dist/index.ts';
+import { NodeWeakMap, IterMode } from '@blitzts/lezer/common';
 
 /**
 A collection of Go-related [snippets](https://codemirror.net/6/docs/ref/#autocomplete.snippet).

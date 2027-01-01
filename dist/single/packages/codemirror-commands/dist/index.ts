@@ -1,7 +1,7 @@
 import { Annotation, Facet, combineConfig, StateField, Transaction, ChangeSet, ChangeDesc, EditorSelection, StateEffect, Text, findClusterBreak, countColumn, CharCategory } from '../../codemirror-state/dist/index.ts';
 import { EditorView, Direction } from '../../codemirror-view/dist/index.ts';
 import { IndentContext, getIndentation, indentString, matchBrackets, syntaxTree, getIndentUnit, indentUnit } from '../../codemirror-language/dist/index.ts';
-import { NodeProp } from '../../lezer-common/dist/index.ts';
+import { NodeProp } from '@blitzts/lezer/common';
 
 /**
 Comment or uncomment the current selection. Will use line comments

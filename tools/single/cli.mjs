@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /**
- * Build a single pure-TS package `@blitzts/codemirror` from the 52 workspace
- * packages, using subdirectories + `exports` subpaths instead of 52 NPM packages.
+ * Build a single pure-TS package `@blitzts/codemirror` from the 34 workspace
+ * packages, using subdirectories + `exports` subpaths instead of 34 NPM packages.
  *
  * Only files reachable from declared exports (via relative imports) are shipped.
- * Upstream imports (@codemirror/*, @lezer/*, @replit/codemirror-vim*) are rewritten
- * to relative paths inside the single package, and all third-party dependencies
- * are merged into the root manifest.
+ * Upstream imports (@codemirror/*, @replit/codemirror-vim*) are rewritten to
+ * relative paths inside the single package; @lezer/* imports point to the
+ * separate `@blitzts/lezer` package (`@blitzts/lezer/<short>`). All third-party
+ * dependencies are merged into the root manifest.
  *
  * Path conventions:
  *   pkgRel = relative to packages/<dir>  (e.g. "dist/index.ts")
@@ -27,7 +28,7 @@ function opt(name, fallback) {
   return i >= 0 && args[i + 1] ? args[i + 1] : fallback;
 }
 const OUT = path.resolve(ROOT, opt("out", "dist/single"));
-const VERSION = opt("version", "0.1.0");
+const VERSION = opt("version", "0.2.0");
 const NAME = "@blitzts/codemirror";
 const IMPORT_RE = /((?:from\s+|import\s*\(?\s*|export\s+\*\s+from\s+)["'])([^"']+)(["'])/g;
 
@@ -174,7 +175,9 @@ while (queue.length) {
       const target = resolveRelative(pRel, spec);
       if (target) queue.push(target);
       else unresolved.add(`${pRel} -> ${spec}`);
-    } else if (/^(?:@codemirror|@lezer|@replit)\//.test(spec) || nameToDir.has(spec)) {
+    } else if (/^@lezer\//.test(spec)) {
+      // Lezer lives in the separate @blitzts/lezer package.
+    } else if (/^(?:@codemirror|@replit)\//.test(spec) || nameToDir.has(spec)) {
       const target = resolveUpstream(spec);
       if (target) queue.push(target);
       else unresolved.add(`${pRel} -> ${spec}`);
@@ -207,7 +210,7 @@ for (const item of info) {
 // 3. Rewrite upstream imports in copied .ts files to relative paths.
 let rewritten = 0;
 for (const pRel of needed) {
-  if (!pRel.endsWith(".ts") || pRel.endsWith(".d.ts")) continue;
+  if (!pRel.endsWith(".ts")) continue;
   const file = path.join(OUT, "packages", pRel);
   let code = fs.readFileSync(file, "utf8");
   const original = code;
@@ -215,7 +218,12 @@ for (const pRel of needed) {
     code = code.replace(/import\("\.\/types\.ts"\)/g, 'import("./dist/types")');
   }
   const next = code.replace(IMPORT_RE, (all, pre, spec, post) => {
-    if (!/^(?:@codemirror|@lezer|@replit)\//.test(spec) && !nameToDir.has(spec)) return all;
+    if (/^@lezer\//.test(spec)) {
+      rewritten++;
+      return pre + spec.replace(/^@lezer\//, "@blitzts/lezer/") + post;
+    }
+    if (pRel.endsWith(".d.ts")) return all;
+    if (!/^(?:@codemirror|@replit)\//.test(spec) && !nameToDir.has(spec)) return all;
     const target = resolveUpstream(spec);
     if (!target) return all;
     const fromOut = path.posix.join("packages", pRel);
@@ -250,7 +258,7 @@ for (const item of info) {
 const manifest = {
   name: NAME,
   version: VERSION,
-  description: "Pure TypeScript source packages for CodeMirror 6, Lezer and Vim, with all OpenIDEA/ScriptC patches inlined",
+  description: "Pure TypeScript source packages for CodeMirror 6 and Vim, with all OpenIDEA/ScriptC patches inlined; Lezer is published separately as @blitzts/lezer",
   type: "module",
   exports: exportsMap,
   scriptc: { source: true },
@@ -263,7 +271,7 @@ const manifest = {
     url: "git+https://github.com/blitzts-projects/codemirror.git",
   },
   blitzts: {
-    upstream: "CodeMirror / Lezer / Vim",
+    upstream: "CodeMirror / Vim",
     packages: info.length,
     pureTypeScript: true,
   },
@@ -274,6 +282,7 @@ const readme = [
   `# ${NAME}@${VERSION}`,
   "",
   "Pure TypeScript source release (0 JS/CJS/MJS files) with every historical OpenIDEA/ScriptC patch inlined.",
+  "Lezer packages are published separately as `@blitzts/lezer`.",
   "",
   "## Install",
   "",

@@ -1,4 +1,4 @@
-import { parser } from '../../lezer-sass/dist/index.ts';
+import { parser } from '@blitzts/lezer/sass';
 import { LRLanguage, foldNodeProp, foldInside, indentNodeProp, continuedIndent, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 import { defineCSSCompletionSource } from '../../codemirror-lang-css/dist/index.ts';
 

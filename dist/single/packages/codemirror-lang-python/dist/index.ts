@@ -1,6 +1,6 @@
-import { parser } from '../../lezer-python/dist/index.ts';
+import { parser } from '@blitzts/lezer/python';
 import { syntaxTree, LRLanguage, indentNodeProp, delimitedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
-import { NodeWeakMap, IterMode } from '../../lezer-common/dist/index.ts';
+import { NodeWeakMap, IterMode } from '@blitzts/lezer/common';
 import { snippetCompletion, ifNotIn, completeFromList } from '../../codemirror-autocomplete/dist/index.ts';
 
 const cache = /** @type {NodeWeakMap<unknown>} */ (/*@__PURE__*/new NodeWeakMap());

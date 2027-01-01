@@ -1,7 +1,7 @@
-import { NodeProp, Tree, TreeFragment, Parser, IterMode, NodeType, NodeSet } from '../../lezer-common/dist/index.ts';
+import { NodeProp, Tree, TreeFragment, Parser, IterMode, NodeType, NodeSet } from '@blitzts/lezer/common';
 import { StateEffect, StateField, Facet, EditorState, countColumn, combineConfig, RangeSetBuilder, RangeSet, Prec } from '../../codemirror-state/dist/index.ts';
 import { ViewPlugin, logException, EditorView, Decoration, WidgetType, gutter, GutterMarker, Direction } from '../../codemirror-view/dist/index.ts';
-import { tags, highlightTree, tagHighlighter, styleTags } from '../../lezer-highlight/dist/index.ts';
+import { tags, highlightTree, tagHighlighter, styleTags } from '@blitzts/lezer/highlight';
 import { StyleModule } from 'style-mod';
 import { StringStream } from '../../codemirror-streamparser/dist/index.ts';
 export { StringStream } from '../../codemirror-streamparser/dist/index.ts';

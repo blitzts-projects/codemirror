@@ -1,4 +1,4 @@
-import { parser, configureNesting } from '../../lezer-html/dist/index.ts';
+import { parser, configureNesting } from '@blitzts/lezer/html';
 import { cssLanguage, css } from '../../codemirror-lang-css/dist/index.ts';
 import { javascriptLanguage, typescriptLanguage, jsxLanguage, tsxLanguage, javascript } from '../../codemirror-lang-javascript/dist/index.ts';
 import { EditorView } from '../../codemirror-view/dist/index.ts';

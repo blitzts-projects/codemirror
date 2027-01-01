@@ -1,4 +1,4 @@
-import { parser } from '../../lezer-java/dist/index.ts';
+import { parser } from '@blitzts/lezer/java';
 import { LRLanguage, indentNodeProp, continuedIndent, flatIndent, delimitedIndent, foldNodeProp, foldInside, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 
 /**

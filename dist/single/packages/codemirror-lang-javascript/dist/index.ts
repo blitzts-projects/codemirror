@@ -1,9 +1,9 @@
-import { parser } from '../../lezer-javascript/dist/index.ts';
+import { parser } from '@blitzts/lezer/javascript';
 import { syntaxTree, LRLanguage, indentNodeProp, continuedIndent, flatIndent, delimitedIndent, foldNodeProp, foldInside, defineLanguageFacet, sublanguageProp, LanguageSupport } from '../../codemirror-language/dist/index.ts';
 import { EditorSelection } from '../../codemirror-state/dist/index.ts';
 import { EditorView } from '../../codemirror-view/dist/index.ts';
 import { snippetCompletion, ifNotIn, completeFromList } from '../../codemirror-autocomplete/dist/index.ts';
-import { NodeWeakMap, IterMode } from '../../lezer-common/dist/index.ts';
+import { NodeWeakMap, IterMode } from '@blitzts/lezer/common';
 
 /**
 A collection of JavaScript-related

@@ -1,7 +1,7 @@
 import { LRLanguage, LanguageSupport } from '@codemirror/language';
 import { Extension } from '@codemirror/state';
 import { Completion, CompletionSource } from '@codemirror/autocomplete';
-import { ParserConfig } from '@lezer/lr';
+import { ParserConfig } from '@blitzts/lezer/lr';
 
 /**
 Configuration for an [SQL Dialect](https://codemirror.net/6/docs/ref/#lang-sql.SQLDialect).
