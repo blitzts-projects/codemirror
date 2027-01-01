@@ -1,0 +1,44 @@
+name: Deprecate legacy 52 packages
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type DEPRECATE to confirm'
+        required: true
+        type: string
+
+jobs:
+  deprecate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Configure npm auth
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > ~/.npmrc
+      - name: Deprecate all legacy packages
+        env:
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          if [ "$CONFIRM" != "DEPRECATE" ]; then
+            echo "::error::Confirmation token required"
+            exit 1
+          fi
+          failed=0
+          for f in packages/*/package.json; do
+            name=$(node -p "require('./$f').name")
+            if npm deprecate "${name}@*" "Deprecated: use the single pure-TS package @blitzts/codemirror instead"; then
+              echo "deprecated $name"
+            else
+              echo "FAILED $name"
+              failed=$((failed + 1))
+            fi
+          done
+          echo "failed=$failed"
+          exit "$failed"
