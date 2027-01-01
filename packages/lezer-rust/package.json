@@ -1,0 +1,33 @@
+{
+  "name": "@blitzts/lezer-rust",
+  "version": "1.0.3",
+  "description": "Lezer-based Rust grammar",
+  "main": "dist/index.cjs",
+  "type": "module",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "Marijn Haverbeke <marijn@haverbeke.berlin>",
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/lezer-common": "workspace:*",
+    "@blitzts/lezer-lr": "workspace:*",
+    "@blitzts/lezer-highlight": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/lezer/rust.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@lezer/rust",
+    "upstreamVersion": "1.0.3",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0
+  }
+}

@@ -1,0 +1,6 @@
+packages:
+  - "packages/*"
+
+# Workspace packages resolve to their local @blitzts/* copies first.
+linkWorkspacePackages: true
+preferWorkspacePackages: true

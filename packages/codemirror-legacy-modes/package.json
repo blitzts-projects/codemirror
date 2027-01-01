@@ -1,0 +1,41 @@
+{
+  "name": "@blitzts/codemirror-legacy-modes",
+  "version": "6.5.5",
+  "description": "Collection of ported legacy language modes for the CodeMirror code editor",
+  "keywords": [
+    "editor",
+    "code"
+  ],
+  "author": {
+    "name": "Marijn Haverbeke",
+    "email": "marijn@haverbeke.berlin",
+    "url": "http://marijnhaverbeke.nl"
+  },
+  "type": "module",
+  "exports": {
+    "./mode/*": {
+      "import": "./mode/*.js",
+      "require": "./mode/*.cjs",
+      "types": "./mode/*.d.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/codemirror-streamparser": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://code.haverbeke.berlin/codemirror/legacy-modes.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@codemirror/legacy-modes",
+    "upstreamVersion": "6.5.5",
+    "inlinedPatch": "patches/@codemirror__legacy-modes@6.5.5.patch",
+    "scEquivalenceRewrites": 2
+  }
+}

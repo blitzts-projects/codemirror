@@ -1,0 +1,832 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  packages/codemirror-autocomplete:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+
+  packages/codemirror-commands:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+
+  packages/codemirror-lang-angular:
+    dependencies:
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-lang-javascript':
+        specifier: workspace:*
+        version: link:../codemirror-lang-javascript
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-cpp:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-cpp':
+        specifier: workspace:*
+        version: link:../lezer-cpp
+
+  packages/codemirror-lang-css:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-css':
+        specifier: workspace:*
+        version: link:../lezer-css
+
+  packages/codemirror-lang-go:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-go':
+        specifier: workspace:*
+        version: link:../lezer-go
+
+  packages/codemirror-lang-html:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-lang-css':
+        specifier: workspace:*
+        version: link:../codemirror-lang-css
+      '@blitzts/codemirror-lang-javascript':
+        specifier: workspace:*
+        version: link:../codemirror-lang-javascript
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-css':
+        specifier: workspace:*
+        version: link:../lezer-css
+      '@blitzts/lezer-html':
+        specifier: workspace:*
+        version: link:../lezer-html
+
+  packages/codemirror-lang-java:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-java':
+        specifier: workspace:*
+        version: link:../lezer-java
+
+  packages/codemirror-lang-javascript:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-lint':
+        specifier: workspace:*
+        version: link:../codemirror-lint
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-javascript':
+        specifier: workspace:*
+        version: link:../lezer-javascript
+
+  packages/codemirror-lang-jinja:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-json:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-json':
+        specifier: workspace:*
+        version: link:../lezer-json
+
+  packages/codemirror-lang-less:
+    dependencies:
+      '@blitzts/codemirror-lang-css':
+        specifier: workspace:*
+        version: link:../codemirror-lang-css
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-liquid:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-markdown:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-markdown':
+        specifier: workspace:*
+        version: link:../lezer-markdown
+
+  packages/codemirror-lang-php:
+    dependencies:
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-php':
+        specifier: workspace:*
+        version: link:../lezer-php
+
+  packages/codemirror-lang-python:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-python':
+        specifier: workspace:*
+        version: link:../lezer-python
+
+  packages/codemirror-lang-rust:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-rust':
+        specifier: workspace:*
+        version: link:../lezer-rust
+
+  packages/codemirror-lang-sass:
+    dependencies:
+      '@blitzts/codemirror-lang-css':
+        specifier: workspace:*
+        version: link:../codemirror-lang-css
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-sass':
+        specifier: workspace:*
+        version: link:../lezer-sass
+
+  packages/codemirror-lang-sql:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-vue:
+    dependencies:
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-lang-javascript':
+        specifier: workspace:*
+        version: link:../codemirror-lang-javascript
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-wast:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/codemirror-lang-xml:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-xml':
+        specifier: workspace:*
+        version: link:../lezer-xml
+
+  packages/codemirror-lang-yaml:
+    dependencies:
+      '@blitzts/codemirror-autocomplete':
+        specifier: workspace:*
+        version: link:../codemirror-autocomplete
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+      '@blitzts/lezer-yaml':
+        specifier: workspace:*
+        version: link:../lezer-yaml
+
+  packages/codemirror-language:
+    dependencies:
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-streamparser':
+        specifier: workspace:*
+        version: link:../codemirror-streamparser
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+      style-mod:
+        specifier: ^4.0.0
+        version: 4.1.5
+
+  packages/codemirror-language-data:
+    dependencies:
+      '@blitzts/codemirror-lang-angular':
+        specifier: workspace:*
+        version: link:../codemirror-lang-angular
+      '@blitzts/codemirror-lang-cpp':
+        specifier: workspace:*
+        version: link:../codemirror-lang-cpp
+      '@blitzts/codemirror-lang-css':
+        specifier: workspace:*
+        version: link:../codemirror-lang-css
+      '@blitzts/codemirror-lang-go':
+        specifier: workspace:*
+        version: link:../codemirror-lang-go
+      '@blitzts/codemirror-lang-html':
+        specifier: workspace:*
+        version: link:../codemirror-lang-html
+      '@blitzts/codemirror-lang-java':
+        specifier: workspace:*
+        version: link:../codemirror-lang-java
+      '@blitzts/codemirror-lang-javascript':
+        specifier: workspace:*
+        version: link:../codemirror-lang-javascript
+      '@blitzts/codemirror-lang-jinja':
+        specifier: workspace:*
+        version: link:../codemirror-lang-jinja
+      '@blitzts/codemirror-lang-json':
+        specifier: workspace:*
+        version: link:../codemirror-lang-json
+      '@blitzts/codemirror-lang-less':
+        specifier: workspace:*
+        version: link:../codemirror-lang-less
+      '@blitzts/codemirror-lang-liquid':
+        specifier: workspace:*
+        version: link:../codemirror-lang-liquid
+      '@blitzts/codemirror-lang-markdown':
+        specifier: workspace:*
+        version: link:../codemirror-lang-markdown
+      '@blitzts/codemirror-lang-php':
+        specifier: workspace:*
+        version: link:../codemirror-lang-php
+      '@blitzts/codemirror-lang-python':
+        specifier: workspace:*
+        version: link:../codemirror-lang-python
+      '@blitzts/codemirror-lang-rust':
+        specifier: workspace:*
+        version: link:../codemirror-lang-rust
+      '@blitzts/codemirror-lang-sass':
+        specifier: workspace:*
+        version: link:../codemirror-lang-sass
+      '@blitzts/codemirror-lang-sql':
+        specifier: workspace:*
+        version: link:../codemirror-lang-sql
+      '@blitzts/codemirror-lang-vue':
+        specifier: workspace:*
+        version: link:../codemirror-lang-vue
+      '@blitzts/codemirror-lang-wast':
+        specifier: workspace:*
+        version: link:../codemirror-lang-wast
+      '@blitzts/codemirror-lang-xml':
+        specifier: workspace:*
+        version: link:../codemirror-lang-xml
+      '@blitzts/codemirror-lang-yaml':
+        specifier: workspace:*
+        version: link:../codemirror-lang-yaml
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-legacy-modes':
+        specifier: workspace:*
+        version: link:../codemirror-legacy-modes
+
+  packages/codemirror-legacy-modes:
+    dependencies:
+      '@blitzts/codemirror-streamparser':
+        specifier: workspace:*
+        version: link:../codemirror-streamparser
+
+  packages/codemirror-lint:
+    dependencies:
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      crelt:
+        specifier: ^1.0.5
+        version: 1.0.7
+
+  packages/codemirror-merge:
+    dependencies:
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      style-mod:
+        specifier: ^4.1.0
+        version: 4.1.5
+
+  packages/codemirror-search:
+    dependencies:
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      crelt:
+        specifier: ^1.0.5
+        version: 1.0.7
+
+  packages/codemirror-state:
+    dependencies:
+      '@marijn/find-cluster-break':
+        specifier: ^1.0.0
+        version: 1.0.4
+
+  packages/codemirror-streamparser: {}
+
+  packages/codemirror-view:
+    dependencies:
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      crelt:
+        specifier: ^1.0.6
+        version: 1.0.7
+      style-mod:
+        specifier: ^4.1.0
+        version: 4.1.5
+      w3c-keyname:
+        specifier: ^2.2.4
+        version: 2.2.8
+
+  packages/codemirror-vim:
+    dependencies:
+      '@blitzts/codemirror-commands':
+        specifier: workspace:*
+        version: link:../codemirror-commands
+      '@blitzts/codemirror-language':
+        specifier: workspace:*
+        version: link:../codemirror-language
+      '@blitzts/codemirror-search':
+        specifier: workspace:*
+        version: link:../codemirror-search
+      '@blitzts/codemirror-state':
+        specifier: workspace:*
+        version: link:../codemirror-state
+      '@blitzts/codemirror-view':
+        specifier: workspace:*
+        version: link:../codemirror-view
+      '@blitzts/codemirror-vim-core':
+        specifier: workspace:*
+        version: link:../codemirror-vim-core
+
+  packages/codemirror-vim-core: {}
+
+  packages/lezer-common: {}
+
+  packages/lezer-cpp:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-css:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-generator:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-go:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-highlight: {}
+
+  packages/lezer-html:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-java:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-javascript:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-json:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-lr: {}
+
+  packages/lezer-markdown:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+
+  packages/lezer-php:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-python:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-rust:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-sass:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-xml:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+  packages/lezer-yaml:
+    dependencies:
+      '@blitzts/lezer-common':
+        specifier: workspace:*
+        version: link:../lezer-common
+      '@blitzts/lezer-highlight':
+        specifier: workspace:*
+        version: link:../lezer-highlight
+      '@blitzts/lezer-lr':
+        specifier: workspace:*
+        version: link:../lezer-lr
+
+packages:
+
+  '@marijn/find-cluster-break@1.0.4':
+    resolution: {integrity: sha512-Wy0V7+SGUjnF9/TkiM1hKVDPj7jKXduPNboMVtHTA8dySMURWqfg/JZ9E2Sq8JgSJmkl7k7Qe9FLeMSrSraWmQ==}
+
+  crelt@1.0.7:
+    resolution: {integrity: sha512-aK6BbWfhf4U/wCcLHKPJl/xa6VkVstRaPywWtMKGwuOLc/wZTyQYuoxgvZnNsBvv7Kg3YTBQYYBCggcviQczuA==}
+
+  style-mod@4.1.5:
+    resolution: {integrity: sha512-WQ2llCZa9sZSkJA+aOwpg5DkfbAXFKGh//t3MRTBeruFiSBC+GXUmbBzrw3bXyboCWAbtCW9InDfBsXrRD/rAg==}
+
+  w3c-keyname@2.2.8:
+    resolution: {integrity: sha512-dpojBhNsCNN7T82Tm7k26A6G9ML3NkhDsnw9n/eoxSRlVBB4CEtIQ/KTCLI2Fwf3ataSXRhYFkQi3SlnFwPvPQ==}
+
+snapshots:
+
+  '@marijn/find-cluster-break@1.0.4': {}
+
+  crelt@1.0.7: {}
+
+  style-mod@4.1.5: {}
+
+  w3c-keyname@2.2.8: {}

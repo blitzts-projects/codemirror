@@ -1,0 +1,62 @@
+{
+  "name": "@blitzts/codemirror-language-data",
+  "version": "6.5.2",
+  "description": "Language metadata and dynamic loading for the CodeMirror code editor",
+  "keywords": [
+    "editor",
+    "code"
+  ],
+  "author": {
+    "name": "Marijn Haverbeke",
+    "email": "marijn@haverbeke.berlin",
+    "url": "http://marijnhaverbeke.nl"
+  },
+  "type": "module",
+  "main": "dist/index.cjs",
+  "exports": {
+    "import": "./dist/index.js",
+    "require": "./dist/index.cjs"
+  },
+  "types": "dist/index.d.ts",
+  "module": "dist/index.js",
+  "sideEffects": false,
+  "license": "MIT",
+  "dependencies": {
+    "@blitzts/codemirror-language": "workspace:*",
+    "@blitzts/codemirror-lang-angular": "workspace:*",
+    "@blitzts/codemirror-lang-cpp": "workspace:*",
+    "@blitzts/codemirror-lang-css": "workspace:*",
+    "@blitzts/codemirror-lang-go": "workspace:*",
+    "@blitzts/codemirror-lang-html": "workspace:*",
+    "@blitzts/codemirror-lang-java": "workspace:*",
+    "@blitzts/codemirror-lang-javascript": "workspace:*",
+    "@blitzts/codemirror-lang-jinja": "workspace:*",
+    "@blitzts/codemirror-lang-json": "workspace:*",
+    "@blitzts/codemirror-lang-liquid": "workspace:*",
+    "@blitzts/codemirror-lang-less": "workspace:*",
+    "@blitzts/codemirror-lang-markdown": "workspace:*",
+    "@blitzts/codemirror-lang-php": "workspace:*",
+    "@blitzts/codemirror-lang-python": "workspace:*",
+    "@blitzts/codemirror-lang-rust": "workspace:*",
+    "@blitzts/codemirror-lang-sass": "workspace:*",
+    "@blitzts/codemirror-lang-sql": "workspace:*",
+    "@blitzts/codemirror-lang-vue": "workspace:*",
+    "@blitzts/codemirror-lang-wast": "workspace:*",
+    "@blitzts/codemirror-lang-xml": "workspace:*",
+    "@blitzts/codemirror-lang-yaml": "workspace:*",
+    "@blitzts/codemirror-legacy-modes": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codemirror/language-data.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "blitzts": {
+    "upstream": "@codemirror/language-data",
+    "upstreamVersion": "6.5.2",
+    "inlinedPatch": null,
+    "scEquivalenceRewrites": 0
+  }
+}

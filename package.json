@@ -1,0 +1,13 @@
+{
+  "name": "blitzts-codemirror",
+  "version": "6.44.2-blitzts.1",
+  "private": true,
+  "type": "module",
+  "description": "CodeMirror / Lezer / Vim packages for ScriptC and @blitzts, with historical pnpm patches and SC equivalence rewrites inlined into source",
+  "scripts": {
+    "migrate": "node scripts/migrate.mjs",
+    "verify": "node scripts/verify.mjs",
+    "publish:packages": "node scripts/publish.mjs"
+  },
+  "license": "MIT"
+}
