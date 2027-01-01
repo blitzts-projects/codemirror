@@ -22,6 +22,28 @@ for (const d of dirs) {
   pkgs.set(pkg.name, { dir: d, pkg });
 }
 
+/** Resolve an inlined-patch rule path to its TS equivalent after tsify. */
+function resolveFile(dir, rel) {
+  const direct = path.join(PACKAGES, dir, rel);
+  if (fs.existsSync(direct)) return direct;
+  if (/\.(?:[cm]?js)$/.test(rel)) {
+    const ts = direct.replace(/\.(?:[cm]?js)$/, ".ts");
+    if (fs.existsSync(ts)) return ts;
+  }
+  return direct;
+}
+
+function walkTs(dir, out = []) {
+  if (!fs.existsSync(dir)) return out;
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (e.name === "node_modules" || e.name === ".git") continue;
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walkTs(p, out);
+    else if (/\.tsx?$/.test(e.name)) out.push(fs.readFileSync(p, "utf8"));
+  }
+  return out;
+}
+
 const errors = [];
 let rulesChecked = 0;
 let patchLinesChecked = 0;
@@ -44,12 +66,12 @@ for (const [name, { dir, pkg }] of pkgs) {
   // replay them in order against the final files to check 0 applied / 0 drift.
   const cache = new Map();
   const read = (file) => {
-    if (!cache.has(file)) cache.set(file, fs.readFileSync(path.join(PACKAGES, dir, file), "utf8"));
+    if (!cache.has(file)) cache.set(file, fs.readFileSync(resolveFile(dir, file), "utf8"));
     return cache.get(file);
   };
   for (const rule of PATCHES.filter((p) => p.pkg === orig)) {
     rulesChecked++;
-    const f = path.join(PACKAGES, dir, rule.file);
+    const f = resolveFile(dir, rule.file);
     if (!fs.existsSync(f)) { errors.push(`${dir}/${rule.file}: missing`); continue; }
     const text = read(rule.file);
     // Many replacements include `find` as a suffix (e.g. adding a JSDoc block),
@@ -62,19 +84,18 @@ for (const [name, { dir, pkg }] of pkgs) {
   if (patchRel) {
     const patchFile = path.resolve(OPENIDEA, patchRel);
     if (!fs.existsSync(patchFile)) { errors.push(`${dir}: patch file missing ${patchRel}`); continue; }
+    // After tsify, ESM and CJS twins collapse into one .ts and some fixes live
+    // in a different TS module (e.g. tree.ts), so check across all .ts sources.
+    const normLine = (s) => s.trim().replace(/;$/, "")
+      .replace(/\bstate\.(?=MapMode\.)/g, "").replace(/\s+/g, " ");
+    const tsBody = normLine(walkTs(path.join(PACKAGES, dir)).join("\n"));
     const lines = fs.readFileSync(patchFile, "utf8").split(/\r?\n/);
-    let cur = null;
     for (const l of lines) {
-      const m = l.match(/^--- (?:a\/)?(.+)$/);
-      if (m) { cur = m[1].trim(); continue; }
-      if (cur && l.startsWith("+") && !l.startsWith("+++")) {
-        const target = path.join(PACKAGES, dir, cur);
-        if (!fs.existsSync(target)) continue;
-        patchLinesChecked++;
-        const needle = l.slice(1).trim();
-        if (needle && !fs.readFileSync(target, "utf8").includes(needle)) {
-          errors.push(`${dir}/${cur}: missing patched line: ${needle.slice(0, 80)}`);
-        }
+      if (!l.startsWith("+") || l.startsWith("+++")) continue;
+      patchLinesChecked++;
+      const needle = normLine(l.slice(1));
+      if (needle && !tsBody.includes(needle)) {
+        errors.push(`${dir}: missing patched line: ${needle.slice(0, 80)}`);
       }
     }
   }

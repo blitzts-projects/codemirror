@@ -234,6 +234,12 @@ for (const item of [...packages.values()].sort((a, b) => a.dir.localeCompare(b.d
   report.push(rec);
 }
 
+if (!opts.dryRun) {
+  const tsify = spawnSync("node", [path.join(ROOT, "tools/tsify/cli.mjs")], { cwd: ROOT, encoding: "utf8" });
+  if (tsify.status !== 0) throw new Error(`tsify failed: ${tsify.stderr || tsify.stdout}`);
+  console.log(tsify.stdout.trim());
+}
+
 console.log(`packages: ${report.length}, patched: ${report.filter((r) => r.patch).length}, dryRun: ${opts.dryRun}`);
 console.log("SC equivalence rewrites: " + report.reduce((n, r) => n + (r.sc?.total || 0), 0));
 for (const r of report) {

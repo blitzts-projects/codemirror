@@ -6,20 +6,20 @@
   "type": "module",
   "exports": {
     ".": {
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": "./dist/index.ts",
+      "require": "./dist/index.ts"
     },
     "./test": {
-      "import": "./dist/test.js",
-      "require": "./dist/test.cjs"
+      "import": "./dist/test.ts",
+      "require": "./dist/test.ts"
     },
     "./dist/test": {
-      "import": "./dist/test.js",
-      "require": "./dist/test.cjs"
+      "import": "./dist/test.ts",
+      "require": "./dist/test.ts"
     },
     "./rollup": {
-      "import": "./dist/rollup-plugin-lezer.js",
-      "require": "./dist/rollup-plugin-lezer.cjs"
+      "import": "./dist/rollup-plugin-lezer.ts",
+      "require": "./dist/rollup-plugin-lezer.ts"
     }
   },
   "module": "dist/index.js",
@@ -38,7 +38,7 @@
     "url": "git+https://code.haverbeke.berlin/lezer/generator.git"
   },
   "bin": {
-    "lezer-generator": "./src/lezer-generator.cjs"
+    "lezer-generator": "./src/lezer-generator.ts"
   },
   "publishConfig": {
     "access": "public"
@@ -47,6 +47,10 @@
     "upstream": "@lezer/generator",
     "upstreamVersion": "1.8.1",
     "inlinedPatch": "patches/@lezer__generator@1.8.1.patch",
-    "scEquivalenceRewrites": 1
+    "scEquivalenceRewrites": 1,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
   }
 }

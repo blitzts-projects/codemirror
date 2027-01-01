@@ -14,8 +14,8 @@
   "type": "module",
   "main": "dist/index.cjs",
   "exports": {
-    "import": "./dist/index.js",
-    "require": "./dist/index.cjs"
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
   },
   "types": "dist/index.d.ts",
   "module": "dist/index.js",
@@ -41,6 +41,10 @@
     "upstream": "@codemirror/language",
     "upstreamVersion": "6.13.1",
     "inlinedPatch": "patches/@codemirror__language@6.13.1.patch",
-    "scEquivalenceRewrites": 6
+    "scEquivalenceRewrites": 6,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
   }
 }

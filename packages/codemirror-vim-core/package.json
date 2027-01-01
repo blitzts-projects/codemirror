@@ -7,14 +7,14 @@
     "url": "https://github.com/mightyguava"
   },
   "type": "module",
-  "main": "./vim.js",
+  "main": "./vim.ts",
   "types": "./main.d.ts",
   "exports": {
     ".": {
       "types": "./main.d.ts",
-      "default": "./vim.js"
+      "default": "./vim.ts"
     },
-    "./test/vim_test.js": "./test/vim_test.js"
+    "./test/vim_test.js": "./test/vim_test.ts"
   },
   "keywords": [
     "editor",
@@ -41,6 +41,10 @@
     "upstream": "@replit/codemirror-vim-core",
     "upstreamVersion": "0.1.0",
     "inlinedPatch": "patches/@replit__codemirror-vim-core@0.1.0.patch",
-    "scEquivalenceRewrites": 1
+    "scEquivalenceRewrites": 1,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
   }
 }

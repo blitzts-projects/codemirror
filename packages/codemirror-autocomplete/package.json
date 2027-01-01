@@ -14,8 +14,8 @@
   "type": "module",
   "main": "dist/index.cjs",
   "exports": {
-    "import": "./dist/index.js",
-    "require": "./dist/index.cjs"
+    "import": "./dist/index.ts",
+    "require": "./dist/index.ts"
   },
   "types": "dist/index.d.ts",
   "module": "dist/index.js",
@@ -38,6 +38,10 @@
     "upstream": "@codemirror/autocomplete",
     "upstreamVersion": "6.20.3",
     "inlinedPatch": "patches/@codemirror__autocomplete@6.20.3.patch",
-    "scEquivalenceRewrites": 0
+    "scEquivalenceRewrites": 0,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
   }
 }

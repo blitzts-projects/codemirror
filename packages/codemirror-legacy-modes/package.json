@@ -14,8 +14,8 @@
   "type": "module",
   "exports": {
     "./mode/*": {
-      "import": "./mode/*.js",
-      "require": "./mode/*.cjs",
+      "import": "./mode/*.ts",
+      "require": "./mode/*.ts",
       "types": "./mode/*.d.ts"
     },
     "./package.json": "./package.json"
@@ -36,6 +36,10 @@
     "upstream": "@codemirror/legacy-modes",
     "upstreamVersion": "6.5.5",
     "inlinedPatch": "patches/@codemirror__legacy-modes@6.5.5.patch",
-    "scEquivalenceRewrites": 2
+    "scEquivalenceRewrites": 2,
+    "tsified": true
+  },
+  "scriptc": {
+    "source": true
   }
 }
