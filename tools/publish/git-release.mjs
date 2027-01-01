@@ -25,7 +25,8 @@ function opt(name, fallback) {
   return i >= 0 && args[i + 1] ? args[i + 1] : fallback;
 }
 const tag = opt("tag", "v0.1.0");
-const repo = opt("repo", "https://github.com/blitzts-projects/codemirror.git");
+const rawRepo = opt("repo", "https://github.com/blitzts-projects/codemirror.git");
+const repo = rawRepo.startsWith("git+") ? rawRepo : `git+${rawRepo}`;
 const notesFile = opt("notes-file", "");
 const dryRun = args.includes("--dry-run");
 
@@ -69,7 +70,7 @@ const body = [
   "",
   "```bash",
   `# 单个包，例如 @blitzts/codemirror-state`,
-  `pnpm add "git+${repo}#${tag}&path:packages/codemirror-state"`,
+  `pnpm add "${repo}#${tag}&path:packages/codemirror-state"`,
   "",
   `# pnpm 12+ 需要在 pnpm-workspace.yaml 中允许 Git 子依赖：`,
   `# blockExoticSubdeps: false`,
@@ -79,7 +80,7 @@ const body = [
   "",
   "| 包名 | 版本 | Git 协议 spec |",
   "| --- | --- | --- |",
-  ...rows.map((r) => `| \`${r.name}\` | ${r.version} | \`git+${repo}#${tag}&path:packages/${r.dir}\` |`),
+  ...rows.map((r) => `| \`${r.name}\` | ${r.version} | \`${repo}#${tag}&path:packages/${r.dir}\` |`),
   "",
 ].join("\n");
 
