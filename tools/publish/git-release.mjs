@@ -66,6 +66,7 @@ const body = [
   "",
   `Git 协议可安装快照：${repo}#${tag}`,
   "",
+  "所有包均为纯 TypeScript 源码（0 个 JS/CJS/MJS，入口全部指向 .ts），且均带 `\"scriptc\": { \"source\": true }`。",
   "所有内部依赖已固定为同仓库同 tag 的 Git 子目录引用，无需 NPM registry。",
   "",
   "## 安装方式（pnpm）",
